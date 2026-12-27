@@ -135135,6 +135135,45 @@
                 "import": true,
                 "name": "Abhuman Detail",
                 "hidden": false,
+                "associations": [
+                  {
+                    "name": "Leading",
+                    "id": "pa0c-38d8-746d-5c95",
+                    "action": "group",
+                    "childId": "unit",
+                    "childName": "unit",
+                    "includeChildSelections": true,
+                    "label": "Leader",
+                    "max": 1,
+                    "min": 0,
+                    "scope": "force",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "c9eb-2007-af01-a853",
+                            "childName": "Ogryn Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "37ad-63e5-1786-87cf",
+                            "childName": "Bullgryn Squad",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
                 "id": "4d65-dad2-8df9-10fa"
               },
               {

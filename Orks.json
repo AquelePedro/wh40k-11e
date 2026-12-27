@@ -99802,6 +99802,36 @@
                 "import": true,
                 "name": "Kill Kommanda",
                 "hidden": false,
+                "associations": [
+                  {
+                    "name": "Leading",
+                    "id": "paa9-33f1-373c-7fbc",
+                    "action": "group",
+                    "childId": "unit",
+                    "childName": "unit",
+                    "includeChildSelections": true,
+                    "label": "Leader",
+                    "max": 1,
+                    "min": 0,
+                    "scope": "force",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "303-267f-e45c-6aa9",
+                            "childName": "Kommandos",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
                 "id": "3963-9f84-50d6-f067"
               }
             ],
