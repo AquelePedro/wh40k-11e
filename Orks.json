@@ -101896,7 +101896,37 @@
                 "import": true,
                 "name": "Kaptin's Hat",
                 "hidden": false,
-                "id": "2360-b563-bf28-e846"
+                "id": "2360-b563-bf28-e846",
+                "associations": [
+                  {
+                    "name": "Leading",
+                    "id": "pad4-28e0-34e7-4eba",
+                    "action": "group",
+                    "childId": "unit",
+                    "childName": "unit",
+                    "includeChildSelections": true,
+                    "label": "Leader",
+                    "max": 1,
+                    "min": 0,
+                    "scope": "force",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "1de9-b138-28a1-9c4b",
+                            "childName": "Flash Gitz",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
