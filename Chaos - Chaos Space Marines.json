@@ -123680,6 +123680,36 @@
                 "import": true,
                 "name": "Pact of Cursed Pinions",
                 "hidden": false,
+                "associations": [
+                  {
+                    "name": "Leading",
+                    "id": "paf1-3944-3737-2f47",
+                    "action": "group",
+                    "childId": "unit",
+                    "childName": "unit",
+                    "includeChildSelections": true,
+                    "label": "Leader",
+                    "max": 1,
+                    "min": 0,
+                    "scope": "force",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "9f33-ff4a-d948-4636",
+                            "childName": "Warp Talons",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
                 "id": "1a17-962f-fa9c-5a8f",
                 "constraints": [
                   {
@@ -126004,6 +126034,36 @@
                 "import": true,
                 "name": "Sorrowscent Vulture",
                 "hidden": false,
+                "associations": [
+                  {
+                    "name": "Leading",
+                    "id": "pa28-4a47-4e58-3cfb",
+                    "action": "group",
+                    "childId": "unit",
+                    "childName": "unit",
+                    "includeChildSelections": true,
+                    "label": "Leader",
+                    "max": 1,
+                    "min": 0,
+                    "scope": "force",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "9f33-ff4a-d948-4636",
+                            "childName": "Warp Talons",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
                 "id": "b2c2-46f6-27b5-7082",
                 "sortIndex": 36
               }
