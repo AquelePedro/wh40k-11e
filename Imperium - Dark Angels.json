@@ -3623,7 +3623,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Command phase, if this unit is unengaged, you can place it in Strategic Reserves. If you do, it can make an ingress move in your next Movement phase, including in your first turn.",
+                "$text": "In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n■ Place this unit in strategic reserves.\n■ This unit can make an ingress move in your next Movement phase (including in your first turn).",
                 "name": "Effect",
                 "typeId": "d9a-5fdb-d4de-51a8"
               }
@@ -4901,12 +4901,12 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-3 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 3, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Damaged: 1-3 Wounds Remaining",
+            "name": "Damaged 3",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -5738,7 +5738,25 @@
         "name": "Nephilim Jetfighter",
         "hidden": false,
         "id": "4f36-6609-efac-baa6",
-        "page": 39
+        "page": 39,
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a0c1-1ced-4946-c6ba",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -5870,12 +5888,12 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-3 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 3, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Damaged: 1-3 Wounds Remaining",
+            "name": "Damaged 3",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -6514,7 +6532,25 @@
         "name": "Ravenwing Dark Talon",
         "hidden": false,
         "id": "9b3d-e812-4248-522",
-        "page": 37
+        "page": 37,
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "24e0-992f-b207-1714",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -7523,6 +7559,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "75fa-e268-21a5-fcc7",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -8369,7 +8421,25 @@
         "name": "Ravenwing Darkshroud",
         "hidden": false,
         "id": "152b-a271-df2b-21a9",
-        "page": 33
+        "page": 33,
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "79a3-1e62-57e2-aeff",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -9663,6 +9733,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "cfcc-8340-6494-cfb8",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -9998,12 +10084,6 @@
             "name": "Mounted"
           },
           {
-            "targetId": "5a61-81ac-eb7c-a87e",
-            "id": "8d25-cb88-fc79-34c2",
-            "primary": false,
-            "name": "Grenades"
-          },
-          {
             "targetId": "aff3-d6a3-2a95-9dc",
             "id": "6a3c-2f7a-63fb-71ee",
             "primary": false,
@@ -10038,6 +10118,12 @@
             "id": "6b63-c6f6-8391-604c",
             "primary": true,
             "name": "Character"
+          },
+          {
+            "targetId": "e33d-891d-33aa-e9bf",
+            "id": "d5ea-882c-9bab-b498",
+            "primary": false,
+            "name": "Explosives"
           }
         ],
         "profiles": [
@@ -12082,6 +12168,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "39b4-408c-ee62-e806",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "associations": [
@@ -13084,6 +13186,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0741-c8d6-819f-fee2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -13227,6 +13345,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "85af-8ec8-afe8-473a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -14924,6 +15058,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "37b2-5292-cce6-4793",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }

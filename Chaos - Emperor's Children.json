@@ -1086,7 +1086,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Each time a model makes an attack that targets this unit, subtract 1 from the Hit roll.",
+                    "$text": "Each time a model makes an attack that targets this model, subtract 1 from the Hit roll.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -11847,6 +11847,15 @@
             "shared": true,
             "id": "3241-1112-6ec2-2ec4",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "fb5b-9ddb-a0be-802b",
+            "includeChildSelections": true
           }
         ],
         "profiles": [
@@ -12369,6 +12378,22 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "fb5b-9ddb-a0be-802b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -12461,7 +12486,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -16312,7 +16337,7 @@
           {
             "characteristics": [
               {
-                "$text": "Units can disembark from this TRANSPORT after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
+                "$text": "Units can disembark from this TRANSPORT after it has Advanced. Units that do so count as having made a Normal move, and cannot declare a charge that turn.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -16998,7 +17023,7 @@
               {
                 "rules": [
                   {
-                    "description": "^^**Emperor's Children Character**^^ units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to Advance and Charge rolls made for them.\n\nAt the start of the battle, your **^^Warlord^^**'s unit is your army's Favoured Champions. The first time in each player's turn that an **^^Emperor's Children Character**^^ unit from your army destroys an enemy unit, after resolving all of its attacks, that **^^Character**^^ unit becomes your army's Favoured Champions, replacing the old one.\n\nEach time a model in your army's Favoured Champions unit makes an attack, you can re-roll the Wound roll.",
+                    "description": "Emperor's Children Character units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to Advance and Charge rolls made for them.\nAt the start of the battle, your WARLORD's unit is your army's Favoured Champions. The first time in each player's turn that an EMPEROR'S CHILDREN CHARACTER unit from your army destroys an enemy unit, after resolving all of its attacks, that CHARACTER unit becomes your army's new Favoured Champions, replacing the old one.\nEach time a model in your army's Favoured Champions unit makes an attack, you can re-roll the Wound roll.",
                     "name": "Internal Rivalries",
                     "id": "26e3-58c8-a7f2-9697",
                     "hidden": false
@@ -17075,7 +17100,7 @@
               {
                 "rules": [
                   {
-                    "description": "Each time an ^^**Emperor's Children**^^ unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have the ability:\n- [^^Lethal Hits^^]\n- [^^Sustained Hits 1^^]",
+                    "description": "Each time an Emperor's Children unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have that ability:\n■ [LETHAL HITS]\n■ [SUSTAINED HITS 1]",
                     "name": "Exquisite Swordsmanship",
                     "id": "39f0-3f81-55b0-5da6",
                     "hidden": false
@@ -17229,7 +17254,7 @@
               {
                 "rules": [
                   {
-                    "description": "At the start of the battle round, if your **^^Warlord^^** is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your **^^Warlord**^^ model suffers D3 mortal wounds.\n\n**^^Emperor's Children^^** units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).\n\n1+: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n3+: Each time a model in this unit makes an attack, re-roll a Wound roll of 1.\n5+: Melee weapons equipped by models in this unit have the [^^Lethal Hits^^] and [^^Sustained Hits 1^^]] abilities.\n7+: Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+.",
+                    "description": "At the start of the battle round, if your WARLORD is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your WARLORD model suffers D3 mortal wounds.\nEmperor's Children units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).\nPACT POINTS: BONUS\n1+: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n3+: Each time a model in this unit makes an attack, re-roll a Wound roll of 1.\n5+: Melee weapons equipped by models in this unit have the [LETHAL HITS] and [SUSTAINED HITS 1] abilities.\n7+: Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+.",
                     "name": "Pledges to the Dark Prince",
                     "id": "2aec-b6cb-9185-ff51",
                     "hidden": false
@@ -26971,7 +26996,7 @@
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
-                "$text": "3+",
+                "$text": "2+",
                 "name": "BS",
                 "typeId": "94d-8a98-cf90-183e"
               },

@@ -8128,7 +8128,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time you make a Blessings of Khorne roll, if this model is on the battlefield, you can re-roll up to 6 of the D6 rolled.",
+                "$text": "Each time you make a Blessings of Khorne roll, if this model is on the battlefield, you can re-roll up to six of the D6 rolled.",
                 "name": "Effect",
                 "typeId": "64d6-2545-b925-8bb5"
               }
@@ -8142,7 +8142,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly ^^**World Eaters^^** unit is within 6\" of this model, you can ignore any or all modifiers to that unit's Move characteristic and to Advance and Charge rolls made for it, and each time a model in that unit makes a melee attack, you can ignore any or all modifiers to that attack's Weapon Skill characteristic and/or any or all modifiers to the Hit roll.",
+                "$text": "While a friendly WORLD EATERS unit is within 6\" of this unit, that unit's melee attacks can:\n■ Re‐roll hit rolls of 1.\n■ Re‐roll wound rolls of 1.",
                 "name": "Effect",
                 "typeId": "64d6-2545-b925-8bb5"
               }
@@ -20618,7 +20618,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -32861,7 +32861,7 @@
               {
                 "rules": [
                   {
-                    "description": "At the start of your Command phase, you can select one of the Idols of Khorne abilities listed below. Until the start of your next Command phase, that ability is active, and its effects apply to all ^^**World Eaters Titanic^^** and ^^**World Eaters Monster^^** units from your army. You can only select each Idols of Khorne ability once per battle.\n\n\n**Idol of Infinite Rage (Aura)**\nWhile a friendly ^^**Jakhals^^** or ^^**Goremongers^^** unit is within 6\" of this model (or within 9\" if this model is ^^**Titanic^^**), each time a model in that unit makes an attack, add 1 to the Hit roll and add 1 to the Wound roll.\n\n\n**Idol of Burning Wrath (Aura)**\nWhile a friendly ^^**Jakhals^^** or ^^**Goremongers^^** unit is within 6\" of this model (or within 9\" if this model is ^^**Titanic^^**), add 1\" to the Movement characteristic of models in that unit and add 1 to Advance and Charge rolls made for that unit.\n\n\n**Idol of Blessed Blood (Aura)**\nWhile a friendly ^^**Jakhals^^** or ^^**Goremongers^^** unit is within 6\" of this model (or within 9\" if this model is ^^**Titanic^^**), models in that unit have a 4+ invulnerable save.\n\n\n^^**Jakhals^^** or ^^**Goremongers^^** units from your army have the ^^**Battleline^^** keyword.",
+                    "description": "At the start of your Command phase, you can select one of the Idols of Khorne abilities listed below. Until the start of your next Command phase, that ability is active and its effects apply to all World Eaters Titanic and World Eaters Monster units from your army. You can only select each Idols of Khorne ability once per battle.\nIdol of Infinite Rage (Aura)\nWhile a friendly Jakhals or Goremongers unit is within 6\" of this model (or within 9\" if this model is TITANIC), each time a model in that unit makes an attack, add 1 to the Hit roll and add 1 to the Wound roll.\nIdol of Burning Wrath (Aura)\nWhile a friendly JAKHALS or GOREMONGERS unit is within 6\" of this model (or within 9\" if this model is TITANIC), add 1\" to the Move characteristic of models in that unit and add 1 to Advance and Charge rolls made for that unit.\nIdol of Blessed Blood (Aura)\nWhile a friendly JAKHALS or GOREMONGERS unit is within 6\" of this model (or within 9\" if this model is TITANIC), models in that unit have a 4+ invulnerable save.\nKEYWORDS\nJAKHALS and GOREMONGERS units from your army have the BATTLELINE keyword.",
                     "name": "Idols of Khorne",
                     "id": "a16e-406b-5111-da3f",
                     "hidden": false
@@ -33077,7 +33077,7 @@
               {
                 "rules": [
                   {
-                    "description": "Each time a ^^**World Eaters^^** unit from your army disembarks from a ^^**Transport^^**, until then end of the turn, add 1 to Charge rolls made for that unit and that unit's melee weapons have the [Lance] ability.",
+                    "description": "Each time a World Eaters unit from your army disembarks from a Transport, until the end of the turn, add 1 to Charge rolls made for that unit and that unit's melee weapons have the [lance] ability.",
                     "name": "Rush to the Fray",
                     "id": "2b4b-2f29-7f3f-e161",
                     "hidden": false
@@ -45498,7 +45498,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "At the start of your Shooting phase, you can select one ^^**Vehicle^^** model within 6\" of the bearer or, if the bearer is embarked within a ^^**Transport^^**, you can select that ^^**Transport^^** model. Until the end of the phase, after the selected model has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                    "$text": "World Eaters model only. At the start of your Shooting phase, you can select one Vehicle model within 6\" of the bearer or, if the bearer is embarked within a Transport, you can select that TRANSPORT model. Until the end of the phase, after the selected model has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }

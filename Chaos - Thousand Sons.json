@@ -8580,7 +8580,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a unit disembarks from this TRANSPORT after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+                "$text": "Each time a unit disembarks from this TRANSPORT after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -39793,7 +39793,7 @@
           {
             "characteristics": [
               {
-                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a Stratagem, you can use this ability. If you do, increase the CP cost of that use of that Stratagem by 1CP.",
+                "$text": "Each time your opponent targets a unit from their army with a stratagem, if that unit is within 12\" of this model, increase the cost of that use of that stratagem by 1CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -39817,6 +39817,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "eaed-b368-af61-f700"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP."
+              }
+            ],
+            "name": "One Head Looks Forward",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "7dd8-17d1-95b4-89c6"
           }
         ],
         "infoLinks": [
@@ -41974,6 +41988,12 @@
             "id": "5951-9d7a-5446-7c9c",
             "targetId": "5fa1-9079-f32b-ce1e",
             "primary": false
+          },
+          {
+            "targetId": "ddad-e1d6-b68a-4aa8",
+            "id": "a4b3-5ab2-41df-cf89",
+            "primary": false,
+            "name": "Blue"
           }
         ],
         "selectionEntries": [
@@ -42401,7 +42421,7 @@
                 "typeId": "893f-9000-ccf7-648e"
               }
             ],
-            "name": "Blue claws (ref. only)",
+            "name": "Blue claws",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -42489,7 +42509,7 @@
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "Coruscating blue flames (ref. only)",
+            "name": "Coruscating blue flames",
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
@@ -42533,7 +42553,7 @@
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "Coruscating yellow flames (ref. only)",
+            "name": "Coruscating yellow flames",
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
@@ -42577,7 +42597,7 @@
                 "typeId": "893f-9000-ccf7-648e"
               }
             ],
-            "name": "Yellow claws (ref. only)",
+            "name": "Yellow claws",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -42778,7 +42798,7 @@
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "Coruscating Yellow flames (ref. only)",
+            "name": "Coruscating yellow flames",
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
@@ -42822,7 +42842,7 @@
                 "typeId": "893f-9000-ccf7-648e"
               }
             ],
-            "name": "Yellow claws (ref. only)",
+            "name": "Yellow claws",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -45707,7 +45727,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Destroyer of Futures",
+            "name": "Destroyer of Futures (Once per phase, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,

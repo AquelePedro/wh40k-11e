@@ -1394,7 +1394,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model makes a ranged attack that targets an enemy unit (excluding units that can Fly), add 1 to the Hit roll.",
+                "$text": "Each time this model makes a ranged attack that targets a unit that cannot FLY, add 1 to the Hit roll.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -20600,7 +20600,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1CP.",
+                "$text": "Each time you select this model as the target of a stratagem, roll one D6: on a 5+, you gain 1CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -21453,7 +21453,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1CP.",
+                "$text": "Each time you select this model as the target of a stratagem, roll one D6: on a 5+, you gain 1CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -24942,6 +24942,33 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "52d3-71a9-f755-d6aa",
+                    "childName": "Hastarii Exterminators",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d653-1ac3-d944-224f",
+                    "childName": "Hastarii Fusiliers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a523-606f-b05c-851e",
+                    "childName": "Servitor Battleclade",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -26944,13 +26971,6 @@
             "primary": false
           },
           {
-            "id": "7f26-cf45-e68e-b37d",
-            "name": "Infantry",
-            "hidden": false,
-            "targetId": "cf47-a0d7-7207-29dc",
-            "primary": false
-          },
-          {
             "id": "cfe1-b7d0-da3f-7963",
             "name": "Character",
             "hidden": false,
@@ -26976,6 +26996,12 @@
             "id": "17f1-7e08-6faf-ee0a",
             "primary": false,
             "name": "Legio Cybernetica"
+          },
+          {
+            "targetId": "dbd4-63-af05-998",
+            "id": "59a7-2160-4f63-cf12",
+            "primary": false,
+            "name": "Vehicle"
           }
         ],
         "entryLinks": [
@@ -45476,7 +45502,7 @@
           {
             "type": "upgrade",
             "import": true,
-            "name": "TL-409",
+            "name": "TL-4Ø9",
             "hidden": false,
             "id": "3c7a-55cf-0e00-e031",
             "constraints": [
@@ -45586,7 +45612,7 @@
             ],
             "profiles": [
               {
-                "name": "TL-409",
+                "name": "TL-4Ø9",
                 "typeId": "f77d-b953-8fa4-b762",
                 "typeName": "Ranged Weapons",
                 "hidden": false,

@@ -1187,6 +1187,12 @@
             "id": "9cab-97d2-c57a-ce3",
             "primary": false,
             "name": "Faction: Black Templars"
+          },
+          {
+            "targetId": "1fb1-3603-a4bd-485",
+            "id": "3884-bc53-7b1a-630f",
+            "primary": false,
+            "name": "Chaplain"
           }
         ],
         "profiles": [
@@ -2827,11 +2833,11 @@
                           }
                         ],
                         "import": true,
-                        "name": "Close combat weapon",
+                        "name": "Knives and Fists",
                         "hidden": false,
                         "type": "selectionEntry",
                         "id": "7296-c7ab-7009-a29a",
-                        "targetId": "6c7d-af5b-482-6fbe"
+                        "targetId": "5b82-1272-5eaf-1439"
                       },
                       {
                         "constraints": [
@@ -3300,11 +3306,11 @@
                           }
                         ],
                         "import": true,
-                        "name": "Close combat weapon",
+                        "name": "Knives and Fists",
                         "hidden": false,
                         "type": "selectionEntry",
                         "id": "5aca-4274-fe47-302d",
-                        "targetId": "6c7d-af5b-482-6fbe"
+                        "targetId": "5b82-1272-5eaf-1439"
                       },
                       {
                         "constraints": [
@@ -3830,6 +3836,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "98a9-82fe-9519-62f2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -5143,6 +5165,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "b381-39f1-153a-b902",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -5415,7 +5453,7 @@
         "constraints": [
           {
             "type": "max",
-            "value": 1,
+            "value": 3,
             "field": "selections",
             "scope": "roster",
             "shared": true,
@@ -6132,6 +6170,22 @@
             "type": "add",
             "value": "Cannot have a standard Emperor's Champion AND an Anointed Emperor's Champion",
             "field": "error"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4203-5e64-70bd-9412",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -8531,6 +8585,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "6e41-bf9f-317c-e83f"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "6ef1-843f-8b34-2803"
           }
         ],
         "entryLinks": [
@@ -8569,13 +8637,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "8764-551d-2808-4ab6",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
           {
             "modifiers": [
               {
@@ -9164,6 +9225,22 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4144-d2c1-e753-353",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -9246,13 +9323,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "e246-a9bb-7fc6-6cbc",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
           {
             "modifiers": [
               {
@@ -9410,6 +9480,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "5969-e1f0-6e8c-0284"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "b99d-f503-4f37-7236"
           }
         ],
         "selectionEntryGroups": [
@@ -9916,6 +10000,22 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "65e4-b4e7-3940-bcfe",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -10070,6 +10170,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "660a-e14d-c5f9-d7eb"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "4df4-a42f-1bf8-36cc"
           }
         ],
         "entryLinks": [
@@ -10108,13 +10222,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "254e-2e16-8c45-7347",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
           {
             "modifiers": [
               {
@@ -10690,6 +10797,22 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "65e4-b4e7-3940-bcfe",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -11567,6 +11690,22 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "813d-ffc1-1acf-8f71",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -11731,6 +11870,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "e705-b66e-817a-c351"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 6, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "a46e-7fcc-d9de-ce7e"
           }
         ],
         "constraints": [
@@ -11771,13 +11924,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Damaged: 1-6 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "cbce-c7a7-9011-aeba",
-            "targetId": "9b86-25e5-bc99-0c44"
-          },
           {
             "modifiers": [
               {
@@ -12450,6 +12596,22 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4144-d2c1-e753-353",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -12575,13 +12737,6 @@
         ],
         "infoLinks": [
           {
-            "name": "Damaged: 1-6 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "7232-b839-6063-53b3",
-            "targetId": "9b86-25e5-bc99-0c44"
-          },
-          {
             "modifiers": [
               {
                 "type": "append",
@@ -12675,6 +12830,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "a465-4308-c6d9-8385"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 6, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "ba76-390b-8601-de07"
           }
         ],
         "selectionEntryGroups": [
@@ -13370,6 +13539,22 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4144-d2c1-e753-353",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -14191,6 +14376,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c8b4-d1c3-2ecb-e24b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -15037,6 +15240,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7b14-70f8-fb08-4b9e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -15322,7 +15543,7 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
@@ -15337,7 +15558,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Pistol",
+                "$text": "Close-quarters",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -16133,6 +16354,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "b8d9-d86e-5e32-c982",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -16799,6 +17038,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "03c9-e93f-4dde-10a4",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -16860,13 +17117,6 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b68a-5ded-65ac-98c"
-          },
-          {
-            "name": "Damaged: 1-6 Wounds Remaining",
-            "id": "ff1a-1739-c1f5-aa9b",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "9b86-25e5-bc99-0c44"
           },
           {
             "name": "Combat Doctrines",
@@ -16962,6 +17212,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "e9bb-0343-bb7d-22cc"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 6, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "f9b2-d4a0-92eb-5a28"
           }
         ],
         "entryLinks": [
@@ -17040,13 +17304,6 @@
             "hidden": false,
             "id": "b3c3-10f5-2b03-634c",
             "targetId": "75e8-57c4-40e3-1817",
-            "primary": false
-          },
-          {
-            "name": "Grenades",
-            "hidden": false,
-            "id": "6e47-b2c7-a517-3861",
-            "targetId": "5a61-81ac-eb7c-a87e",
             "primary": false
           },
           {
@@ -17550,6 +17807,37 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "aadd-5430-a016-778f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "e21f-8e64-c5d-7df0",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "470a-6daa-9014-12df",
+                "shared": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -17639,7 +17927,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "c9fa-607b-ffce-8762"
+                    "id": "9a02-ef3b-7e98-77a7"
                   }
                 ],
                 "profiles": [
@@ -17685,7 +17973,7 @@
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
-                    "id": "a834-e48d-9398-844a"
+                    "id": "0abb-2893-c33e-9631"
                   }
                 ],
                 "entryLinks": [
@@ -17693,7 +17981,7 @@
                     "import": true,
                     "name": "Sternguard Bolt Pistol",
                     "hidden": false,
-                    "id": "79f9-c501-a07f-10fa",
+                    "id": "d217-f74b-e5e4-db91",
                     "type": "selectionEntry",
                     "targetId": "4f36-2df5-903a-5541"
                   },
@@ -17705,7 +17993,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "9aa0-8b87-66f7-de8f"
+                        "id": "94fc-2997-ed20-a87f"
                       },
                       {
                         "type": "max",
@@ -17713,15 +18001,15 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "524b-8d4a-9a59-1c17"
+                        "id": "7007-3490-4c5b-812d"
                       }
                     ],
                     "import": true,
-                    "name": "Sternguard Bolt Rifle",
+                    "name": "Artificer Firearm",
                     "hidden": false,
-                    "id": "0277-8830-6dd4-f156",
+                    "id": "9787-e423-ea7b-9c61",
                     "type": "selectionEntry",
-                    "targetId": "874a-4375-dbc3-b412"
+                    "targetId": "63b0-8dfb-856d-77bf"
                   },
                   {
                     "constraints": [
@@ -17731,7 +18019,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "2f69-f8ad-23fc-2d8e"
+                        "id": "0c93-c622-e25e-f83b"
                       },
                       {
                         "type": "max",
@@ -17739,22 +18027,22 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "6f92-28ad-b01b-bd1d"
+                        "id": "630d-0fe8-0119-2c58"
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Ceramite Fists",
                     "hidden": false,
-                    "id": "e6f4-2a5c-e1f8-e79c",
+                    "id": "9738-deb3-f5c2-8f2f",
                     "type": "selectionEntry",
-                    "targetId": "db5b-fe94-e50c-4f4b"
+                    "targetId": "cfbb-a695-d5d6-e58b"
                   }
                 ],
                 "type": "model",
                 "import": true,
-                "name": "Sternguard Veteran w/ Bolt Rifle",
+                "name": "Sternguard Veteran",
                 "hidden": false,
-                "id": "26ce-cb2b-7a9b-b2c6"
+                "id": "96de-cc71-1225-9010"
               },
               {
                 "constraints": [
@@ -17764,7 +18052,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "1fa9-5b2d-1f35-6dc5"
+                    "id": "abeb-0cc9-378e-8f57"
                   },
                   {
                     "type": "max",
@@ -17772,7 +18060,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "6edf-075f-0787-f8c8"
+                    "id": "dfe5-a65c-c449-c24f"
                   }
                 ],
                 "entryLinks": [
@@ -17780,29 +18068,45 @@
                     "entryLinks": [
                       {
                         "import": true,
-                        "name": "Weapon Upgrades",
+                        "name": "Weapon Modifications",
                         "hidden": false,
-                        "id": "14bf-0da3-2bc2-0e29",
+                        "id": "da4f-7b80-6cc3-66b6",
                         "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
+                        "targetId": "f9da-852a-d7f0-92e9"
                       }
                     ],
                     "import": true,
                     "name": "Sternguard Bolt Pistol",
                     "hidden": false,
-                    "id": "0619-f0f7-b87b-305b",
                     "type": "selectionEntry",
+                    "id": "9536-d1a1-6a4e-a4ce",
                     "targetId": "4f36-2df5-903a-5541"
                   },
                   {
                     "import": true,
                     "name": "Terminator Honours upgrade",
                     "hidden": false,
-                    "id": "31eb-e594-4638-7574",
+                    "id": "018c-624b-fc27-a7f3",
                     "type": "selectionEntry",
                     "targetId": "e7f9-66f5-9b9e-c587"
                   },
                   {
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "9a3e-682e-e88b-f082",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Artificer Firearm",
+                    "hidden": false,
+                    "id": "3881-9599-d059-bd2d",
+                    "type": "selectionEntry",
+                    "targetId": "63b0-8dfb-856d-77bf",
                     "constraints": [
                       {
                         "type": "min",
@@ -17810,7 +18114,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "4387-d95d-19bc-2ee0"
+                        "id": "b7ac-061b-4ace-8c28"
                       },
                       {
                         "type": "max",
@@ -17818,25 +18122,9 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "fa95-59c9-fd3a-0f9a"
+                        "id": "6c5f-b63b-a07a-6308"
                       }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "1bfa-5978-5382-e028",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Close combat weapon",
-                    "hidden": false,
-                    "id": "baa8-cf6a-3834-e6aa",
-                    "type": "selectionEntry",
-                    "targetId": "db5b-fe94-e50c-4f4b"
+                    ]
                   }
                 ],
                 "selectionEntryGroups": [
@@ -17848,7 +18136,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "5012-a450-f3a2-5afa"
+                        "id": "1604-2d7c-39aa-7190"
                       },
                       {
                         "type": "max",
@@ -17856,7 +18144,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "ed46-f15b-08c5-c51e"
+                        "id": "a272-f483-f7ad-3cd1"
                       }
                     ],
                     "entryLinks": [
@@ -17864,287 +18152,61 @@
                         "entryLinks": [
                           {
                             "import": true,
-                            "name": "Weapon Upgrades",
+                            "name": "Weapon Modifications",
                             "hidden": false,
-                            "id": "48c2-d8eb-1209-fbff",
+                            "id": "dca1-e690-2c90-9778",
                             "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
+                            "targetId": "f9da-852a-d7f0-92e9"
                           }
                         ],
                         "import": true,
-                        "name": "Combi-weapon",
+                        "name": "Power weapon",
                         "hidden": false,
-                        "id": "03c1-ac9c-5ad0-abff",
+                        "id": "1652-7841-6d83-cc88",
                         "type": "selectionEntry",
-                        "targetId": "2c13-8cdd-f66b-bcae"
+                        "targetId": "e1b5-a74f-b2ec-c7ed"
                       },
                       {
                         "entryLinks": [
                           {
                             "import": true,
-                            "name": "Weapon Upgrades",
+                            "name": "Weapon Modifications",
                             "hidden": false,
-                            "id": "8a17-7c2e-4776-6557",
+                            "id": "2a9e-7006-872b-c40c",
                             "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
+                            "targetId": "f9da-852a-d7f0-92e9"
                           }
                         ],
                         "import": true,
-                        "name": "Sternguard Bolt Rifle",
+                        "name": "Power fist",
                         "hidden": false,
-                        "id": "c2ed-611e-50b1-cf08",
+                        "id": "bab0-b29d-a5ec-72e1",
                         "type": "selectionEntry",
-                        "targetId": "874a-4375-dbc3-b412"
-                      }
-                    ],
-                    "name": "Weapon Option",
-                    "id": "8947-fba3-8407-b5f2",
-                    "hidden": false,
-                    "defaultSelectionEntryId": "816a-5359-89d4-ab0d"
-                  },
-                  {
-                    "selectionEntries": [
+                        "targetId": "eafc-b80a-2dee-6c84"
+                      },
                       {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "Melee",
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132"
-                              },
-                              {
-                                "$text": "6",
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110"
-                              },
-                              {
-                                "$text": "3+",
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6"
-                              },
-                              {
-                                "$text": "5",
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba"
-                              },
-                              {
-                                "$text": "-1",
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e"
-                              },
-                              {
-                                "$text": "-",
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
-                              }
-                            ],
-                            "name": "Chainsword",
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "hidden": false,
-                            "id": "eef1-71cc-bb3b-3016"
-                          }
-                        ],
                         "entryLinks": [
                           {
                             "import": true,
-                            "name": "Weapon Upgrades",
+                            "name": "Weapon Modifications",
                             "hidden": false,
-                            "id": "4506-515e-0ea0-1b99",
+                            "id": "8d65-cefc-6dcb-d8eb",
                             "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
+                            "targetId": "f9da-852a-d7f0-92e9"
                           }
                         ],
-                        "type": "upgrade",
                         "import": true,
                         "name": "Astartes Chainsword",
                         "hidden": false,
-                        "id": "aa1f-01f9-7060-78a2"
-                      },
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "Melee",
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132"
-                              },
-                              {
-                                "$text": "5",
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110"
-                              },
-                              {
-                                "$text": "3+",
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6"
-                              },
-                              {
-                                "$text": "5",
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba"
-                              },
-                              {
-                                "$text": "-2",
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e"
-                              },
-                              {
-                                "$text": "-",
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
-                              }
-                            ],
-                            "name": "Power Weapon",
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "hidden": false,
-                            "id": "e1ef-f585-86bf-e1b7"
-                          }
-                        ],
-                        "categoryLinks": [
-                          {
-                            "name": "Power Weapon",
-                            "hidden": false,
-                            "id": "f2cf-c499-187f-55ef",
-                            "targetId": "72a2-ff76-451c-9d12",
-                            "primary": false
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Upgrades",
-                            "hidden": false,
-                            "id": "9b6e-2ffe-87df-497e",
-                            "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Power Weapon",
-                        "hidden": false,
-                        "id": "af8f-6ea0-dad2-4fbf"
-                      },
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "Melee",
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132"
-                              },
-                              {
-                                "$text": "4",
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110"
-                              },
-                              {
-                                "$text": "3+",
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6"
-                              },
-                              {
-                                "$text": "8",
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba"
-                              },
-                              {
-                                "$text": "-2",
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e"
-                              },
-                              {
-                                "$text": "-",
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
-                              }
-                            ],
-                            "name": "Power Fist",
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "hidden": false,
-                            "id": "47a1-c6f6-1ab8-8846"
-                          }
-                        ],
-                        "categoryLinks": [
-                          {
-                            "name": "Power Fist Weapon",
-                            "hidden": false,
-                            "id": "9e3c-79fa-7ea5-c9a8",
-                            "targetId": "0241-18a2-8ea4-2341",
-                            "primary": false
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Upgrades",
-                            "hidden": false,
-                            "id": "a147-89a1-6fdb-ac0c",
-                            "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Power Fist",
-                        "hidden": false,
-                        "id": "d964-7381-f774-d389"
+                        "id": "64e8-ead0-8a9d-3197",
+                        "type": "selectionEntry",
+                        "targetId": "f241-f2ab-c2bd-cf0e"
                       }
                     ],
-                    "constraints": [
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "7cb5-6198-8fee-5ad2"
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "17d3-c73e-ed8b-f5b0",
-                            "childId": "2c13-8cdd-f66b-bcae",
-                            "shared": true,
-                            "id": "4cf9-d84c-756b-0b80",
-                            "includeChildSelections": true,
-                            "includeChildForces": true
-                          }
-                        ],
-                        "type": "set",
-                        "value": 0,
-                        "field": "7cb5-6198-8fee-5ad2"
-                      }
-                    ],
-                    "name": "Melee Option",
-                    "id": "74ea-a1ea-9073-b2af",
-                    "hidden": false
+                    "name": "Melee Weapon",
+                    "hidden": false,
+                    "id": "59b7-5209-cd0b-5fa8",
+                    "defaultSelectionEntryId": "64e8-ead0-8a9d-3197"
                   }
                 ],
                 "profiles": [
@@ -18190,14 +18252,14 @@
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
-                    "id": "5ec1-369e-c584-72da"
+                    "id": "5dd1-84c5-6c2c-0bc8"
                   }
                 ],
                 "type": "model",
                 "import": true,
                 "name": "Sternguard Veteran Sergeant",
                 "hidden": false,
-                "id": "17d3-c73e-ed8b-f5b0"
+                "id": "e35d-1d52-202a-494f"
               },
               {
                 "entryLinks": [
@@ -18205,8 +18267,8 @@
                     "import": true,
                     "name": "Sternguard Bolt Pistol",
                     "hidden": false,
-                    "id": "ad0f-0f24-cdaa-5201",
                     "type": "selectionEntry",
+                    "id": "ef7e-b0f0-86b7-79d4",
                     "targetId": "4f36-2df5-903a-5541"
                   },
                   {
@@ -18217,7 +18279,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "b0f2-dbf6-52d4-e2dd"
+                        "id": "19e7-6ce6-117d-51ad"
                       },
                       {
                         "type": "max",
@@ -18225,15 +18287,15 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "f145-62cd-3cac-ec6f"
+                        "id": "c2b2-878a-d789-86e5"
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Ceramite Fists",
                     "hidden": false,
-                    "id": "d4ff-67fd-69bb-4467",
+                    "id": "ddc0-c16a-f4ee-d5fa",
                     "type": "selectionEntry",
-                    "targetId": "db5b-fe94-e50c-4f4b"
+                    "targetId": "cfbb-a695-d5d6-e58b"
                   }
                 ],
                 "constraints": [
@@ -18243,7 +18305,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "93c7-829d-82f9-7e29"
+                    "id": "1346-e686-31c1-aa69"
                   }
                 ],
                 "modifiers": [
@@ -18253,15 +18315,15 @@
                         "type": "equalTo",
                         "value": 10,
                         "field": "selections",
-                        "scope": "a499-86fa-4d0c-b06d",
-                        "childId": "a14d-5fc3-6d6f-56bd",
+                        "scope": "907f-11-c4d1-ec21",
+                        "childId": "bc40-dae5-0eed-3596",
                         "shared": true,
-                        "id": "f4c8-9e9d-28ec-805f"
+                        "id": "645c-d915-4d17-cf88"
                       }
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "93c7-829d-82f9-7e29"
+                    "field": "1346-e686-31c1-aa69"
                   }
                 ],
                 "selectionEntryGroups": [
@@ -18273,7 +18335,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "6736-ae28-d6ca-8c9b"
+                        "id": "bd66-8d48-afaa-1315"
                       },
                       {
                         "type": "max",
@@ -18281,30 +18343,30 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "4b80-eba9-52ca-0cd4"
+                        "id": "8094-2070-3776-d847"
                       }
                     ],
                     "entryLinks": [
                       {
                         "import": true,
-                        "name": "Pyrecannon",
+                        "name": "Sternguard Heavy Bolter",
                         "hidden": false,
-                        "id": "7e09-b7fb-14d7-4217",
+                        "id": "bd02-33d9-ba0b-59b2",
                         "type": "selectionEntry",
-                        "targetId": "a5e9-6435-6e86-d339"
+                        "targetId": "a418-befd-3e1b-87be"
                       },
                       {
                         "import": true,
-                        "name": "Sternguard Heavy Bolter",
+                        "name": "Pyrecannon",
                         "hidden": false,
-                        "id": "4b0a-8837-1c88-fb00",
+                        "id": "0062-df47-a82b-78f9",
                         "type": "selectionEntry",
-                        "targetId": "a418-befd-3e1b-87be"
+                        "targetId": "a5e9-6435-6e86-d339"
                       }
                     ],
                     "name": "Weapon Option",
-                    "id": "17f4-c25b-803a-6b53",
-                    "hidden": false
+                    "hidden": false,
+                    "id": "b584-e087-2e9c-f2b2"
                   }
                 ],
                 "profiles": [
@@ -18350,139 +18412,14 @@
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
-                    "id": "5f0f-ee80-fdc5-58ec"
+                    "id": "bdde-5f1c-988d-4b49"
                   }
                 ],
                 "type": "model",
                 "import": true,
                 "name": "Sternguard Veteran w/ Special Weapon",
                 "hidden": false,
-                "id": "4ea5-5b69-8543-9af3"
-              },
-              {
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 9,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "a4a2-c7f7-e12e-a48e"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Sternguard Bolt Pistol",
-                    "hidden": false,
-                    "id": "2d34-4deb-8b50-4ab2",
-                    "type": "selectionEntry",
-                    "targetId": "4f36-2df5-903a-5541"
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "4e61-cb5e-5183-f4a6"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "2ef2-e8a3-8c81-9d1e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Combi-weapon",
-                    "hidden": false,
-                    "id": "ab34-b26e-d4f8-a98c",
-                    "type": "selectionEntry",
-                    "targetId": "2c13-8cdd-f66b-bcae"
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "982f-6684-66f7-0ea6"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "9fab-c894-5bed-e245"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Close combat weapon",
-                    "hidden": false,
-                    "id": "b019-6735-f401-21c0",
-                    "type": "selectionEntry",
-                    "targetId": "db5b-fe94-e50c-4f4b"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "6\"",
-                        "name": "M",
-                        "typeId": "e703-ecb6-5ce7-aec1"
-                      },
-                      {
-                        "$text": "5",
-                        "name": "T",
-                        "typeId": "d29d-cf75-fc2d-34a4"
-                      },
-                      {
-                        "$text": "3+",
-                        "name": "Sv",
-                        "typeId": "450-a17e-9d5e-29da"
-                      },
-                      {
-                        "$text": "2",
-                        "name": "W",
-                        "typeId": "750a-a2ec-90d3-21fe"
-                      },
-                      {
-                        "$text": "6+",
-                        "name": "LD",
-                        "typeId": "58d2-b879-49c7-43bc"
-                      },
-                      {
-                        "$text": "1",
-                        "name": "OC",
-                        "typeId": "bef7-942a-1a23-59f8"
-                      },
-                      {
-                        "name": "InSv",
-                        "typeId": "55a7-5b54-c60d-11dc",
-                        "$text": ""
-                      }
-                    ],
-                    "name": "Sternguard Veteran Squad",
-                    "typeId": "c547-1836-d8a-ff4f",
-                    "typeName": "Unit",
-                    "hidden": false,
-                    "id": "5a95-fd33-f1ce-771a"
-                  }
-                ],
-                "type": "model",
-                "import": true,
-                "name": "Sternguard Veteran w/ Combi-weapon",
-                "hidden": false,
-                "id": "cea5-8e9b-e115-a293"
+                "id": "2f50-e176-52db-7214"
               }
             ],
             "constraints": [
@@ -18492,7 +18429,7 @@
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
-                "id": "df1c-ff79-f6e1-3205"
+                "id": "5815-8c64-5711-f053"
               },
               {
                 "type": "min",
@@ -18500,13 +18437,13 @@
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
-                "id": "58aa-e6f2-49c8-4b7a"
+                "id": "7234-8e78-0fdb-9bd0"
               }
             ],
             "name": "Sternguard Veterans",
-            "id": "a14d-5fc3-6d6f-56bd",
             "hidden": false,
-            "defaultSelectionEntryId": "5700-4122-349a-e5da",
+            "id": "bc40-dae5-0eed-3596",
+            "defaultSelectionEntryId": "96de-cc71-1225-9010",
             "sortIndex": 2
           }
         ],
@@ -18568,6 +18505,37 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "dc86-ef61-5255-5fb6",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "e21f-8e64-c5d-7df0",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "470a-6daa-9014-12df",
+                "shared": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -18577,13 +18545,6 @@
             "id": "5312-81a1-1011-c78b",
             "targetId": "cf47-a0d7-7207-29dc",
             "primary": true
-          },
-          {
-            "name": "Grenades",
-            "hidden": false,
-            "id": "bb0f-7b22-d89c-85fb",
-            "targetId": "5a61-81ac-eb7c-a87e",
-            "primary": false
           },
           {
             "name": "Imperium",
@@ -18618,6 +18579,12 @@
             "hidden": false,
             "targetId": "e33d-891d-33aa-e9bf",
             "primary": false
+          },
+          {
+            "targetId": "6e7-40c-58d9-e402",
+            "id": "5013-6fd6-e883-c559",
+            "primary": false,
+            "name": "Faction: Adeptus Astartes"
           }
         ],
         "profiles": [
@@ -19034,7 +19001,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "69ea-16b4-1630-f370"
+                    "id": "5480-f95d-0582-642d"
                   },
                   {
                     "type": "max",
@@ -19042,7 +19009,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "7cd0-5b85-4876-1efc"
+                    "id": "fe86-ef99-5165-02a7"
                   }
                 ],
                 "entryLinks": [
@@ -19054,7 +19021,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "7cd5-76ac-1d3b-c388"
+                        "id": "3041-db7b-ce29-fb89"
                       },
                       {
                         "type": "max",
@@ -19062,31 +19029,31 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "f08a-72ed-e0db-6602"
+                        "id": "35e1-12df-f172-be47"
                       }
                     ],
                     "entryLinks": [
                       {
                         "import": true,
-                        "name": "Weapon Upgrades",
+                        "name": "Weapon Modifications",
                         "hidden": false,
-                        "id": "ac53-59b3-8905-522c",
+                        "id": "e000-fc43-f0f2-12d1",
                         "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
+                        "targetId": "f9da-852a-d7f0-92e9"
                       }
                     ],
                     "import": true,
                     "name": "Storm bolter",
                     "hidden": false,
-                    "id": "19b8-3459-ff77-10eb",
                     "type": "selectionEntry",
+                    "id": "4690-efc6-85da-b238",
                     "targetId": "eb61-5cd0-5242-74cc"
                   },
                   {
                     "import": true,
                     "name": "Terminator Honours upgrade",
                     "hidden": false,
-                    "id": "911d-87b9-85dd-09cd",
+                    "id": "7ffa-2ab1-8898-2b0a",
                     "type": "selectionEntry",
                     "targetId": "e7f9-66f5-9b9e-c587"
                   }
@@ -19100,7 +19067,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "c001-c721-d815-0ff6"
+                        "id": "849a-c144-c706-f9ba"
                       },
                       {
                         "type": "max",
@@ -19108,7 +19075,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "21af-96b5-5c16-6778"
+                        "id": "32a3-d5bb-cff9-7004"
                       }
                     ],
                     "entryLinks": [
@@ -19116,37 +19083,37 @@
                         "entryLinks": [
                           {
                             "import": true,
-                            "name": "Weapon Upgrades",
+                            "name": "Weapon Modifications",
                             "hidden": false,
-                            "id": "7dbd-2a42-4ecc-0d60",
+                            "id": "d9c0-046a-ba7b-9a38",
                             "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
+                            "targetId": "f9da-852a-d7f0-92e9"
                           }
                         ],
                         "import": true,
                         "name": "Power weapon",
                         "hidden": false,
-                        "id": "311f-7705-8fa8-197a",
                         "type": "selectionEntry",
+                        "id": "11cf-d8c8-f8df-b015",
                         "targetId": "0159-213e-e784-9535"
                       },
                       {
                         "entryLinks": [
                           {
                             "import": true,
-                            "name": "Weapon Upgrades",
+                            "name": "Weapon Modifications",
                             "hidden": false,
-                            "id": "f9d6-31d9-23d6-ac82",
+                            "id": "850e-1bb4-1e0f-fbf4",
                             "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
+                            "targetId": "f9da-852a-d7f0-92e9"
                           }
                         ],
                         "import": true,
                         "name": "Chainfist",
                         "hidden": false,
-                        "id": "c6e3-a8fc-97c2-5473",
                         "type": "selectionEntry",
-                        "targetId": "5a2-c6a5-9b4b-605f",
+                        "id": "6135-1216-1b2c-c64d",
+                        "targetId": "c7a1-528f-d344-4d8a",
                         "costs": [
                           {
                             "name": "pts",
@@ -19159,25 +19126,25 @@
                         "entryLinks": [
                           {
                             "import": true,
-                            "name": "Weapon Upgrades",
+                            "name": "Weapon Modifications",
                             "hidden": false,
-                            "id": "e39a-09ca-d620-e9d9",
+                            "id": "9e04-e7ec-7d2d-3be6",
                             "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
+                            "targetId": "f9da-852a-d7f0-92e9"
                           }
                         ],
                         "import": true,
                         "name": "Power fist",
                         "hidden": false,
-                        "id": "15b0-80fe-519a-b956",
                         "type": "selectionEntry",
+                        "id": "29e5-9b66-d1a5-b8ef",
                         "targetId": "f8d8-7e77-4b71-faac"
                       }
                     ],
                     "name": "Weapon Option",
-                    "id": "084c-d4bd-0514-2ce9",
                     "hidden": false,
-                    "defaultSelectionEntryId": "7227-b99b-6f6e-d8ee"
+                    "id": "7484-ff23-78f7-16e3",
+                    "defaultSelectionEntryId": "29e5-9b66-d1a5-b8ef"
                   }
                 ],
                 "profiles": [
@@ -19223,14 +19190,14 @@
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
-                    "id": "cfe6-3327-a0eb-b81b"
+                    "id": "2f2e-e26b-cd00-b503"
                   }
                 ],
                 "type": "model",
                 "import": true,
                 "name": "Terminator Sergeant",
                 "hidden": false,
-                "id": "7192-aac9-a0c5-8325"
+                "id": "4946-3b2b-c688-fbd9"
               },
               {
                 "entryLinks": [
@@ -19242,7 +19209,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "6835-3a8c-b6a6-2c73"
+                        "id": "061a-0c0d-724c-c458"
                       },
                       {
                         "type": "max",
@@ -19250,14 +19217,14 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "9a2c-2408-2e75-c2f1"
+                        "id": "2e98-9b59-e396-ed85"
                       }
                     ],
                     "import": true,
                     "name": "Power fist",
                     "hidden": false,
-                    "id": "f181-da00-dd54-b230",
                     "type": "selectionEntry",
+                    "id": "bc5b-8e01-85c5-cb73",
                     "targetId": "f8d8-7e77-4b71-faac"
                   },
                   {
@@ -19268,7 +19235,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "87cd-6e48-12de-d85a"
+                        "id": "3041-db7b-ce29-fb89"
                       },
                       {
                         "type": "max",
@@ -19276,14 +19243,14 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "d3fc-aeca-5fd2-2dca"
+                        "id": "35e1-12df-f172-be47"
                       }
                     ],
                     "import": true,
                     "name": "Storm bolter",
                     "hidden": false,
-                    "id": "92d6-c0c9-a3ef-a4e1",
                     "type": "selectionEntry",
+                    "id": "050a-bb30-a652-a520",
                     "targetId": "eb61-5cd0-5242-74cc"
                   }
                 ],
@@ -19294,7 +19261,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "8dc5-f7d9-c53f-6d67"
+                    "id": "7665-64f7-8f11-7bad"
                   }
                 ],
                 "profiles": [
@@ -19340,14 +19307,14 @@
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
-                    "id": "0799-d016-2911-bd42"
+                    "id": "d834-6fb7-d6b4-5d7c"
                   }
                 ],
                 "type": "model",
                 "import": true,
                 "name": "Terminator w/ Power Fist",
                 "hidden": false,
-                "id": "6595-1cf4-cefb-3621"
+                "id": "ad01-0c60-ccb6-8f4b"
               },
               {
                 "entryLinks": [
@@ -19359,7 +19326,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "f7f4-8429-1304-c892"
+                        "id": "3041-db7b-ce29-fb89"
                       },
                       {
                         "type": "max",
@@ -19367,14 +19334,14 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "ede1-f56f-a962-fd7d"
+                        "id": "35e1-12df-f172-be47"
                       }
                     ],
                     "import": true,
                     "name": "Storm bolter",
                     "hidden": false,
-                    "id": "56af-9d04-e495-c59f",
                     "type": "selectionEntry",
+                    "id": "f527-a605-5d0b-4ffc",
                     "targetId": "eb61-5cd0-5242-74cc"
                   },
                   {
@@ -19385,7 +19352,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "a985-88dc-805f-80f5"
+                        "id": "d6d1-b90c-0993-a428"
                       },
                       {
                         "type": "max",
@@ -19393,15 +19360,15 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "8dd0-c21f-fe4f-e7b1"
+                        "id": "c7c5-e479-19eb-2ef1"
                       }
                     ],
                     "import": true,
                     "name": "Chainfist",
                     "hidden": false,
-                    "id": "5afa-8362-6b54-8a47",
                     "type": "selectionEntry",
-                    "targetId": "cb6c-970e-444a-3ec3",
+                    "id": "d4dd-ce3b-8fa3-b08c",
+                    "targetId": "ca81-3e56-4ab6-c52f",
                     "costs": [
                       {
                         "name": "pts",
@@ -19418,7 +19385,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "0be4-3280-34bd-fd59"
+                    "id": "6cdf-c861-f48c-8df3"
                   }
                 ],
                 "profiles": [
@@ -19464,14 +19431,14 @@
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
-                    "id": "8131-18e5-23cf-7e58"
+                    "id": "67ea-d9e5-c6fa-d540"
                   }
                 ],
                 "type": "model",
                 "import": true,
                 "name": "Terminator w/ Chain Fist",
                 "hidden": false,
-                "id": "ce2a-a7d6-ed01-aaf3"
+                "id": "7432-2f14-9c47-8846"
               },
               {
                 "constraints": [
@@ -19481,7 +19448,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "e4f3-1394-da3f-8dd0"
+                    "id": "0948-dcd8-a63c-3176"
                   }
                 ],
                 "modifiers": [
@@ -19491,15 +19458,15 @@
                         "type": "equalTo",
                         "value": 10,
                         "field": "selections",
-                        "scope": "80ad-6e62-65e3-e667",
-                        "childId": "57c1-cad8-095d-71a0",
+                        "scope": "4808-a80b-309a-7933",
+                        "childId": "32d0-83f3-fba2-d064",
                         "shared": true,
-                        "id": "caee-0ee7-bdb5-c571"
+                        "id": "58cb-781c-19e9-c1c7"
                       }
                     ],
                     "type": "set",
                     "value": 2,
-                    "field": "e4f3-1394-da3f-8dd0"
+                    "field": "0948-dcd8-a63c-3176"
                   }
                 ],
                 "selectionEntryGroups": [
@@ -19515,7 +19482,7 @@
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
-                                "id": "a23a-398d-4892-d79f"
+                                "id": "3041-db7b-ce29-fb89"
                               },
                               {
                                 "type": "max",
@@ -19523,14 +19490,14 @@
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
-                                "id": "ace7-ffd0-05a8-2ea1"
+                                "id": "35e1-12df-f172-be47"
                               }
                             ],
                             "import": true,
                             "name": "Storm bolter",
                             "hidden": false,
-                            "id": "41f8-6026-ff2d-e9e4",
                             "type": "selectionEntry",
+                            "id": "4a0e-ed99-a74e-1c87",
                             "targetId": "eb61-5cd0-5242-74cc"
                           },
                           {
@@ -19541,7 +19508,7 @@
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
-                                "id": "9436-174e-b4a8-e45a"
+                                "id": "2107-f6de-8a80-d6d0"
                               },
                               {
                                 "type": "max",
@@ -19549,15 +19516,15 @@
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
-                                "id": "fa6b-fce0-84d1-6688"
+                                "id": "385c-9ee4-3cef-ba8e"
                               }
                             ],
                             "import": true,
                             "name": "Cyclone missile launcher",
                             "hidden": false,
-                            "id": "6061-f4ec-6214-8cd6",
+                            "id": "70cc-3b8a-9ada-6791",
                             "type": "selectionEntry",
-                            "targetId": "19af-a336-8adb-60e7",
+                            "targetId": "da0b-ae86-a275-13f1",
                             "costs": [
                               {
                                 "name": "pts",
@@ -19571,7 +19538,7 @@
                         "import": true,
                         "name": "Cyclone Missile Launcher & Storm Bolter",
                         "hidden": false,
-                        "id": "b5e7-915a-2cf6-96e6"
+                        "id": "5ffb-636d-5755-8f2d"
                       }
                     ],
                     "constraints": [
@@ -19581,7 +19548,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "ac68-ae2a-e646-6c39"
+                        "id": "a585-167f-2786-4263"
                       },
                       {
                         "type": "max",
@@ -19589,7 +19556,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "b0b2-8a9b-421e-c52c"
+                        "id": "ee4b-0e1d-29d4-9940"
                       }
                     ],
                     "entryLinks": [
@@ -19597,22 +19564,22 @@
                         "import": true,
                         "name": "Heavy Flamer",
                         "hidden": false,
-                        "id": "cecd-d581-d818-32dd",
                         "type": "selectionEntry",
+                        "id": "d8b8-ab73-f6c9-20b8",
                         "targetId": "b3e6-f7a7-8357-2055"
                       },
                       {
                         "import": true,
                         "name": "Assault Cannon",
                         "hidden": false,
-                        "id": "05f4-c307-7613-4b6c",
                         "type": "selectionEntry",
+                        "id": "9439-13f7-cca5-e738",
                         "targetId": "2de6-ff2-dc37-b20d"
                       }
                     ],
                     "name": "Ranged Weapon Option",
-                    "id": "47f4-78ba-ddd6-dd35",
-                    "hidden": false
+                    "hidden": false,
+                    "id": "ed33-5d60-2a5c-7fef"
                   },
                   {
                     "entryLinks": [
@@ -19620,9 +19587,9 @@
                         "import": true,
                         "name": "Chainfist",
                         "hidden": false,
-                        "id": "89e7-7bff-ade0-ebf7",
                         "type": "selectionEntry",
-                        "targetId": "5a2-c6a5-9b4b-605f",
+                        "id": "0b01-3780-d77f-0f0e",
+                        "targetId": "c7a1-528f-d344-4d8a",
                         "costs": [
                           {
                             "name": "pts",
@@ -19630,6 +19597,14 @@
                             "value": 5
                           }
                         ]
+                      },
+                      {
+                        "import": true,
+                        "name": "Power fist",
+                        "hidden": false,
+                        "id": "2df1-4b8f-f114-130b",
+                        "type": "selectionEntry",
+                        "targetId": "f8d8-7e77-4b71-faac"
                       }
                     ],
                     "constraints": [
@@ -19639,7 +19614,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "574a-43e6-d914-86b2"
+                        "id": "3317-2eb5-725b-480f"
                       },
                       {
                         "type": "max",
@@ -19647,67 +19622,12 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "9a57-dac1-15a6-3da9"
-                      }
-                    ],
-                    "selectionEntries": [
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "Melee",
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132"
-                              },
-                              {
-                                "$text": "3",
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110"
-                              },
-                              {
-                                "$text": "3+",
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6"
-                              },
-                              {
-                                "$text": "8",
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba"
-                              },
-                              {
-                                "$text": "-2",
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e"
-                              },
-                              {
-                                "$text": "-",
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
-                              }
-                            ],
-                            "name": "Power Fist",
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "hidden": false,
-                            "id": "4626-5942-4884-ce85"
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Power Fist",
-                        "hidden": false,
-                        "id": "2091-913a-2894-0d9f"
+                        "id": "2e9c-e498-d854-07b6"
                       }
                     ],
                     "name": "Melee Weapon Option",
-                    "id": "191c-6b37-f667-1321",
                     "hidden": false,
+                    "id": "27af-1587-ddd9-c339",
                     "defaultSelectionEntryId": "e5be-2982-e40f-d95c"
                   }
                 ],
@@ -19754,14 +19674,14 @@
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
-                    "id": "f69f-a186-f480-9e46"
+                    "id": "8f6d-d135-6ec9-2fdd"
                   }
                 ],
                 "type": "model",
                 "import": true,
                 "name": "Terminator w/ Heavy Weapon",
                 "hidden": false,
-                "id": "21e4-5f17-9fed-f014"
+                "id": "3b89-af1a-3f9e-dd9e"
               }
             ],
             "constraints": [
@@ -19771,7 +19691,7 @@
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
-                "id": "f570-a2b8-c5ea-7be7"
+                "id": "276d-ad42-018a-6406"
               },
               {
                 "type": "max",
@@ -19779,13 +19699,13 @@
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
-                "id": "194f-f76f-d192-7d10"
+                "id": "9801-62f1-dc33-b78f"
               }
             ],
             "name": "Terminators",
-            "id": "57c1-cad8-095d-71a0",
             "hidden": false,
-            "defaultSelectionEntryId": "2-e9c0-140-a1ef",
+            "id": "32d0-83f3-fba2-d064",
+            "defaultSelectionEntryId": "ad01-0c60-ccb6-8f4b",
             "sortIndex": 2
           }
         ],
@@ -19845,6 +19765,37 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "5110-6d2d-8210-7842",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "e21f-8e64-c5d-7df0",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "470a-6daa-9014-12df",
+                "shared": true
               }
             ]
           }

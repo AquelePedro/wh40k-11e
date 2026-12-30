@@ -687,6 +687,17 @@
             "targetId": "paaa-8856-a358-91fb",
             "sortIndex": 4
           }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "c2fc-a523-c7c7-80dc",
+            "includeChildSelections": true
+          }
         ]
       },
       {
@@ -1315,6 +1326,17 @@
             "targetId": "paaa-8856-a358-91fb",
             "sortIndex": 4
           }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "fd9d-50e8-5547-3698",
+            "includeChildSelections": true
+          }
         ]
       },
       {
@@ -1897,6 +1919,17 @@
             "targetId": "paaa-8856-a358-91fb",
             "sortIndex": 4
           }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "aa4a-ab46-1714-fbc1",
+            "includeChildSelections": true
+          }
         ]
       },
       {
@@ -2046,7 +2079,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a Stratagem, this model can use this ability. If it does, increase the CP cost of that use of that Stratagem by 1CP."
+                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, this model can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP."
               }
             ],
             "name": "Reign of Confusion",
@@ -2451,6 +2484,17 @@
             "type": "selectionEntryGroup",
             "targetId": "paaa-8856-a358-91fb",
             "sortIndex": 4
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "e9fd-46e1-10c5-9527",
+            "includeChildSelections": true
           }
         ]
       },
@@ -5297,7 +5341,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes an attack, re-roll a Wound roll of 1. If the target is within range of an objective marker, you can re-roll the Wound roll instead.",
+                "$text": "Each time a model in this unit makes an attack, re-roll a Wound roll of 1. If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Wound roll instead.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -11798,6 +11842,24 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "0744-61ce-619d-ffe1",
+                    "childName": "Deathwatch Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e74-3710-7a66-9d6c",
+                    "childName": "Sanctifiers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -11850,6 +11912,17 @@
                 ]
               }
             ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "0cf8-99ef-4cea-6df4",
+            "includeChildSelections": true
           }
         ]
       },
@@ -12504,6 +12577,33 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "b040-ce24-7e1a-c903",
+                    "childName": "Aquila Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0744-61ce-619d-ffe1",
+                    "childName": "Deathwatch Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e74-3710-7a66-9d6c",
+                    "childName": "Sanctifiers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -12556,6 +12656,17 @@
                 ]
               }
             ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "5e5b-2674-7def-25b1",
+            "includeChildSelections": true
           }
         ]
       },
@@ -13230,6 +13341,24 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "b040-ce24-7e1a-c903",
+                    "childName": "Aquila Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0744-61ce-619d-ffe1",
+                    "childName": "Deathwatch Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -13282,6 +13411,17 @@
                 ]
               }
             ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "b961-dfa6-d982-98c4",
+            "includeChildSelections": true
           }
         ]
       },
@@ -15130,6 +15270,15 @@
                   {
                     "childId": "d44c-5cde-cb79-3ec3",
                     "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0744-61ce-619d-ffe1",
+                    "childName": "Deathwatch Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21051,7 +21200,7 @@
               {
                 "rules": [
                   {
-                    "description": "^^Officio Assassinorum^^ units from your army can use the Overkill, Soulless Horror and Shieldbreaker abilities twice per battle, instead of once per battle (but cannot use such an ability more than once in the same battle round). \n\nWhen mustering your army, each ^^Officio Assassinorum^^ unit from your army has the relevant Extremis ability, and you must increase the points cost of each of those units by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+                    "description": "Officio Assassinorum units from your army can use the Overkill, Soulless Horror and Shieldbreaker abilities twice per battle, instead of once per battle (but cannot use such an ability more than once in the same battle round).\nWhen mustering your army, each OFFICIO ASSASSINORUM unit from your army has the relevant Extremis ability shown on the right, and you must increase the points cost of each of those units by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
                     "name": "Extremis Sanction",
                     "id": "1da6-2e09-b9c2-9504",
                     "hidden": false
@@ -22672,6 +22821,15 @@
             "shared": true,
             "id": "72c9-babe-330d-3d49",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "5559-02a7-bbe1-5f73",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -22982,6 +23140,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "5559-02a7-bbe1-5f73",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "associations": [
@@ -26400,7 +26574,7 @@
           {
             "characteristics": [
               {
-                "$text": "Units can disembark from this TRANSPORT after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
+                "$text": "Units can disembark from this TRANSPORT after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -28670,12 +28844,12 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -33387,6 +33561,12 @@
             "id": "62c1-4af6-b43b-056b",
             "targetId": "b927-8eeb-7cc3-8dec",
             "primary": false
+          },
+          {
+            "targetId": "6df-937-16bc-8c1a",
+            "id": "4b21-151a-e623-2173",
+            "primary": false,
+            "name": "Smoke"
           }
         ],
         "infoLinks": [
@@ -33485,12 +33665,12 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 5, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Damaged: 1-5 Wounds Remaining",
+            "name": "Damaged 5",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -35660,7 +35840,7 @@
                                   {
                                     "characteristics": [
                                       {
-                                        "$text": "24\"",
+                                        "$text": "12\"",
                                         "name": "Range",
                                         "typeId": "9896-9419-16a1-92fc"
                                       },
@@ -35670,7 +35850,53 @@
                                         "typeId": "3bb-c35f-f54-fb08"
                                       },
                                       {
-                                        "$text": "4+",
+                                        "$text": "3+",
+                                        "name": "BS",
+                                        "typeId": "94d-8a98-cf90-183e"
+                                      },
+                                      {
+                                        "$text": "9",
+                                        "name": "S",
+                                        "typeId": "2229-f494-25db-c5d3"
+                                      },
+                                      {
+                                        "$text": "-3",
+                                        "name": "AP",
+                                        "typeId": "9ead-8a10-520-de15"
+                                      },
+                                      {
+                                        "$text": "D3+2",
+                                        "name": "D",
+                                        "typeId": "a354-c1c8-a745-f9e3"
+                                      },
+                                      {
+                                        "$text": "Melta 2",
+                                        "name": "Keywords",
+                                        "typeId": "7f1b-8591-2fcf-d01c"
+                                      }
+                                    ],
+                                    "name": "➤ Combi-weapon - Damnatus",
+                                    "typeId": "f77d-b953-8fa4-b762",
+                                    "typeName": "Ranged Weapons",
+                                    "hidden": false,
+                                    "id": "7e3d-8890-8ab6-126e",
+                                    "publicationId": "4115-3627-e608-39f6",
+                                    "page": 29
+                                  },
+                                  {
+                                    "characteristics": [
+                                      {
+                                        "$text": "12\"",
+                                        "name": "Range",
+                                        "typeId": "9896-9419-16a1-92fc"
+                                      },
+                                      {
+                                        "$text": "3",
+                                        "name": "A",
+                                        "typeId": "3bb-c35f-f54-fb08"
+                                      },
+                                      {
+                                        "$text": "N/A",
                                         "name": "BS",
                                         "typeId": "94d-8a98-cf90-183e"
                                       },
@@ -35690,18 +35916,61 @@
                                         "typeId": "a354-c1c8-a745-f9e3"
                                       },
                                       {
-                                        "$text": "Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1",
+                                        "$text": "Blast 1, Torrent",
                                         "name": "Keywords",
                                         "typeId": "7f1b-8591-2fcf-d01c"
                                       }
                                     ],
-                                    "name": "Combi-weapon",
+                                    "name": "➤ Combi-weapon - Infernus",
                                     "typeId": "f77d-b953-8fa4-b762",
                                     "typeName": "Ranged Weapons",
                                     "hidden": false,
-                                    "id": "e175-56dc-9e1b-3ee4",
+                                    "id": "3759-68b1-49f5-1572",
                                     "publicationId": "4115-3627-e608-39f6",
                                     "page": 29
+                                  },
+                                  {
+                                    "characteristics": [
+                                      {
+                                        "$text": "24\"",
+                                        "name": "Range",
+                                        "typeId": "9896-9419-16a1-92fc"
+                                      },
+                                      {
+                                        "$text": "2",
+                                        "name": "A",
+                                        "typeId": "3bb-c35f-f54-fb08"
+                                      },
+                                      {
+                                        "$text": "3+",
+                                        "name": "BS",
+                                        "typeId": "94d-8a98-cf90-183e"
+                                      },
+                                      {
+                                        "$text": "7",
+                                        "name": "S",
+                                        "typeId": "2229-f494-25db-c5d3"
+                                      },
+                                      {
+                                        "$text": "-2",
+                                        "name": "AP",
+                                        "typeId": "9ead-8a10-520-de15"
+                                      },
+                                      {
+                                        "$text": "2",
+                                        "name": "D",
+                                        "typeId": "a354-c1c8-a745-f9e3"
+                                      },
+                                      {
+                                        "$text": "-",
+                                        "name": "Keywords",
+                                        "typeId": "7f1b-8591-2fcf-d01c"
+                                      }
+                                    ],
+                                    "name": "➤ Combi-weapon - Purgatus",
+                                    "typeId": "f77d-b953-8fa4-b762",
+                                    "typeName": "Ranged Weapons",
+                                    "id": "a781-9c25-a56e-0714"
                                   }
                                 ],
                                 "infoLinks": [
@@ -52622,7 +52891,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Unstoppable Champion",
+            "name": "Unstoppable Champion (Once per battle, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -57447,6 +57716,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "87f9-f9f1-577c-ca19",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -57475,6 +57760,15 @@
             "scope": "self",
             "shared": true,
             "id": "24e9-4a69-61db-fc00",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "87f9-f9f1-577c-ca19",
             "includeChildSelections": true
           }
         ],
@@ -59333,11 +59627,11 @@
               }
             ],
             "import": true,
-            "name": "Close combat weapon",
+            "name": "Knives and Fists",
             "hidden": false,
             "id": "71f2-f856-b046-d9fb",
             "type": "selectionEntry",
-            "targetId": "d831-660c-e45b-6b30"
+            "targetId": "297c-73aa-2d60-2366"
           },
           {
             "import": true,
@@ -59439,68 +59733,6 @@
                 "name": "Deathwatch marksman bolt carbine",
                 "hidden": false,
                 "id": "542e-e8cb-cf58-e32b"
-              },
-              {
-                "infoLinks": [
-                  {
-                    "name": "Precision",
-                    "id": "3fc3-a5dd-5b17-9757",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "9143-31ae-e0a6-6007"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "Melee",
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132"
-                      },
-                      {
-                        "$text": "4",
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110"
-                      },
-                      {
-                        "$text": "3+",
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6"
-                      },
-                      {
-                        "$text": "4",
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba"
-                      },
-                      {
-                        "$text": "-1",
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2"
-                      },
-                      {
-                        "$text": "1",
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e"
-                      },
-                      {
-                        "$text": "Precision",
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e"
-                      }
-                    ],
-                    "name": "Combat knife",
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "hidden": false,
-                    "id": "d945-19d5-cae6-187a"
-                  }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Combat knife",
-                "hidden": false,
-                "id": "d2a2-f2ef-c279-93e4"
               }
             ],
             "name": "Exchange carbine",
@@ -60085,11 +60317,11 @@
               }
             ],
             "import": true,
-            "name": "Close combat weapon",
+            "name": "Knives and Fists",
             "hidden": false,
             "id": "2219-d7c4-7900-bf6b",
             "type": "selectionEntry",
-            "targetId": "d831-660c-e45b-6b30"
+            "targetId": "297c-73aa-2d60-2366"
           }
         ],
         "selectionEntryGroups": [
@@ -60339,11 +60571,11 @@
               }
             ],
             "import": true,
-            "name": "Close combat weapon",
+            "name": "Knives and Fists",
             "hidden": false,
             "id": "4eb1-3bc9-469d-b2b4",
             "type": "selectionEntry",
-            "targetId": "d831-660c-e45b-6b30"
+            "targetId": "297c-73aa-2d60-2366"
           }
         ],
         "selectionEntryGroups": [
@@ -61116,13 +61348,6 @@
             "primary": true
           },
           {
-            "name": "Grenades",
-            "hidden": false,
-            "id": "3472-4360-4aab-2d78",
-            "targetId": "5a61-81ac-eb7c-a87e",
-            "primary": false
-          },
-          {
             "name": "Imperium",
             "hidden": false,
             "id": "8823-9d19-6e33-026f",
@@ -61163,6 +61388,18 @@
             "id": "5ee9-13f8-4eec-145a",
             "targetId": "ab1c-1334-d1cc-08df",
             "primary": false
+          },
+          {
+            "targetId": "e33d-891d-33aa-e9bf",
+            "id": "6ae4-a00f-9bb7-7b19",
+            "primary": false,
+            "name": "Explosives"
+          },
+          {
+            "targetId": "a523-2f75-c927-f911",
+            "id": "5176-36ec-7234-a44a",
+            "primary": false,
+            "name": "Kill Team"
           }
         ],
         "profiles": [
@@ -62079,7 +62316,7 @@
         ],
         "rules": [
           {
-            "description": "Each time an attack targets this unit, if it contains models with different Toughness characteristics, until the attacking unit has finished making its attacks, use the Toughness characteristic of the majority of the models in that unit when determining what roll is required for that attack to successfully wound. If two or more Toughness characteristics are tied for majority, use the highest value. \nFor the purposes of determining which models in this unit can embark within a ^^**Transport^^**, Gravis Veteran models take up the space of 2 models, but can otherwise embark within any ^^**Transport^^** their unit can embark within, even though similar models in other units have the ^^**Gravis^^** keyword. \n**Designer’s Note**: *While the abstractions in the above rule cause some models to behave differently to similar models in other units, they are designed to minimise complicated Transport rules.*",
+            "description": "Each time an attack targets this unit, if it contains models with different T characteristics, until the attacking models has finished making it's attacks, use the T characteristic of the majority of the models in the unit when determining what roll is required for that attack to successfully wound. If two or more T characteristics are tied for majority, use the highest value.\nFor the purpose of determining which models in this unit can embark within a Transport, Gravis Veteran models take up the space of 2 models, but can otherwise embark within any Transport their unit can embark within, even though similar models in other units have the Gravis keyword.",
             "name": "Kill Team",
             "id": "ed36-3471-e179-07f0",
             "hidden": false
@@ -68759,7 +68996,7 @@
       {
         "characteristics": [
           {
-            "$text": "While this unit is leading a unit, it can embark within any Transport that its Bodyguard unit can embark within.",
+            "$text": "While this model is leading a unit, it can embark within any TRANSPORT that its Bodyguard unit can embark within.",
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573"
           }

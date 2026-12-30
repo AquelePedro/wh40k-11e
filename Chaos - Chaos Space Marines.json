@@ -10279,7 +10279,7 @@
                 ],
                 "rules": [
                   {
-                    "description": "When mustering your army, when you select a ^^**HERETIC ASTARTES**^^ unit to include in your army, if that unit is not an EPIC HERO and does not already have one of the following keywords, you must select one for that unit and note it on your Army Roster: KHORNE. TZEENTCH, NURGLE, SLAANESH, CHAOS UNDIVIDED. Each time a unit with one of these keywords gains a weapon ability as the result of a Dark Pact and does not fail the resulting Leadership test, until the end of the phase, that unit gains the associated ability below.\n\nUNITS THAT GAINED [LETHAL HITS]\n\n- ^^**KHORNE:**^^ Each time a model in this unit makes a melee attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n\n- ^^**TZEENTCH:**^^ Each time a model in this unit makes a ranged attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n\n- ^^**CHAOS UNDIVIDED:**^^ Each time a model in this unit makes an attack, re-roll a Hit  roll of 1.\n\nUNITS THAT GAINED [SUSTAINED HITS 1]\n\n- ^^**NURGLE:**^^ Each time a model in this unit makes a ranged attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n\n- ^^**SLAANESH:**^^ Each time a model in this unit makes a melee attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n\n- ^^**CHAOS UNDIVIDED:**^^ Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n\nRESTRICTIONS\n\n- You cannot select the ^^**KHORNE**^^ keyword for a Psyker unit.\n\n- A Character/EPIC HERO unit can only be attached to a unit if both units share the same keyword from the list above.\n\n- A unit can only embark within (or start the battle embarked within) a ^^**TRANSPORT**^^ if both of those units share the same keyword from the list above.",
+                    "description": "When mustering your army, when you select a HERETIC ASTARTES unit to include in your army, if that unit is not an EPIC HERO and does not already have one of the following keywords, you must select one for that unit and note it on your Army Roster: KHORNE. TZEENTCH, NURGLE, SLAANESH, CHAOS UNDIVIDED. Each time a unit with one of these keywords gains a weapon ability as the result of a Dark Pact and does not fail the resulting Leadership test, until the end of the phase, that unit gains the associated ability below.\nUNITS THAT GAINED [LETHAL HITS]\n■ KHORNE: Each time a model in this unit makes a melee attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n■ TZEENTCH: Each time a model in this unit makes a ranged attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n■ CHAOS UNDIVIDED: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\nUNITS THAT GAINED [SUSTAINED HITS 1]\n■ NURGLE: Each time a model in this unit makes a ranged attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n■ SLAANESH: Each time a model in this unit makes a melee attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n■ CHAOS UNDIVIDED: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\nRESTRICTIONS\n■ You cannot select the KHORNE keyword for a Psyker unit.\n■ A Character unit can only be attached to a unit if both units share the same keyword from the list below.\n■ A unit can only embark within (or start the battle embarked within) a TRANSPORT if both of those units share the same keyword from the list below.",
                     "name": "Marks of Chaos",
                     "id": "009d-9d09-08c7-82e5",
                     "hidden": false
@@ -10682,7 +10682,7 @@
               {
                 "rules": [
                   {
-                    "description": "Each time a ^^**Damned**^^ unit from your army with the Dark Pacts ability is selected to make a Normal or Advance move or declare a charge (excluding units that arrived from Reserves this turn) it can make a Desperate Pact. If it does, until the end of the phase, add 2\" to the Move characteristic of models in that unit and add 2 to Charge rolls made for that unit.\n\n\nDesperate Pacts\nEach time a unit makes a Desperate Pact, it must first take a Leadership test; if that test is failed, the unit suffers D3 mortal wounds before any effects of the Desperate Pact are resolved.",
+                    "description": "Each time a DAMNED unit from your army with the Dark Pacts ability is selected to make a Normal or Advance move or declare a charge (excluding units that arrived from Reserves this turn), it can make a Desperate Pact (see below). If it does, until the end of the phase, add 2\" to the Move characteristic of models in that unit and add 2 to Charge rolls made for that unit.\nDesperate Pacts\nEach time a unit makes a Desperate Pact, it must first take a Leadership test; if that test is failed, that unit suffers D3 mortal wounds before any effects of that Desperate Pact are resolved.",
                     "name": "Desperate Devotion",
                     "id": "bb86-b97c-b67c-a1b9",
                     "hidden": false
@@ -10760,7 +10760,7 @@
               {
                 "rules": [
                   {
-                    "description": "Each time a ^^**Heretic Astartes Daemon Vehicle**^^ model from your army makes a Dark Pact, it can invoke its contract. If it does, subtract 1 from the resulting Leadership test when making that Dark Pact and, until the end of the phase:\n- Each time a model in that unit makes a ranged attack, add 1 to the Wound roll.\n- Add 2 to the Attacks characteristic of melee weapons equipped by models in that unit.",
+                    "description": "Each time a HERETIC ASTARTES DAEMON VEHICLE unit from your army makes a Dark Pact, it can invoke its contract. If it does, subtract 1 from the resulting Leadership test when making that Dark Pact, and until the end of the phase:\n■ Each time a model in that unit makes a ranged attack, add 1 to the Wound roll.\n■ Add 2 to the Attacks characteristic of melee weapons equipped by models in that unit.",
                     "name": "Debt to the Soul Forge",
                     "id": "2f24-2a2c-c245-fc6a",
                     "hidden": false
@@ -10832,7 +10832,7 @@
               {
                 "rules": [
                   {
-                    "description": "At the start of the battle, select which augmentations are active for Heretic Astartes Infantry models (excluding Damned models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If Fabius Bile is your WARLORD, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no additional effect.\n**Cholinergic Accelerants:** Add 1 to the Attacks characteristic of melee weapons equipped by this model.**Hyperadrenal Infusion:** Add 2\" to the Move characteristic of this model.**Paraneural Reactions:** Improve the Weapon Skill characteristic of melee weapons equipped by this model by 1.**Supracutaneous Chitination:** Improve the Toughness characteristic of this model by 1.**Macrotensile Sinews:** Add 1 to the Strength characteristic of melee weapons equipped by this model.**Ophthalmic Enhancement:** Improve the Ballistic Skill characteristic of ranged weapons equipped by this model by 1.",
+                    "description": "At the start of the battle, select which augmentations are active for Heretic Astartes Infantry models (excluding Damned models) from your army until the end of the battle. To do so, either select one from the list below, or randomly determine two by rolling two D6. If Fabius Bile is your WARLORD, when randomly determining your augmentations, you can re-roll one or both of the dice. Duplicated augmentations have no additional effect.\n1: Cholinergic Accelerants: Add 1 to the Attacks characteristic of melee weapons equipped by this model.\n2: Hyperadrenal Infusion: Add 2\" to the Move characteristic of this model.\n3: Paraneural Reactions: Improve the Weapon Skill characteristic of melee weapons equipped by this model by 1.\n4: Supracutaneous Chitination: Improve the Toughness characteristic of this model by 1.\n5: Macrotensile Sinews: Add 1 to the Strength characteristic of melee weapons equipped by this model.\n6: Ophthalmic Enhancement: Improve the Ballistic Skill characteristic of ranged weapons equipped by this model by 1.",
                     "name": "Experimental Augmentations",
                     "id": "baec-58bb-7156-3bde",
                     "hidden": false
@@ -11783,7 +11783,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly HERETIC ASTARTES unit (excluding DAMNED units) is within 6\" of this model, each time a model in that unit makes an attack, you can re-roll the Hit roll.",
+                "$text": "While a friendly HERETIC ASTARTES unit is within 6\" (excluding DAMNED units) of this model, each time a model in that unit makes an attack, you can re-roll the Hit roll.",
                 "name": "Ability",
                 "typeId": "2008-312b-5ac0-60ee"
               }
@@ -15788,6 +15788,12 @@
             "hidden": false,
             "targetId": "4f3a-f0f7-6647-348d",
             "primary": true
+          },
+          {
+            "targetId": "1e42-dfae-cbdd-207d",
+            "id": "fe94-f20e-a47a-5339",
+            "primary": false,
+            "name": "Faction: Heretic Astartes"
           }
         ],
         "selectionEntries": [
@@ -18188,6 +18194,18 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
           }
         ],
         "associations": [
@@ -21440,6 +21458,18 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
           }
         ],
         "associations": [
@@ -26988,6 +27018,18 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
           }
         ],
         "associations": [
@@ -29051,6 +29093,30 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
           }
         ],
         "constraints": [
@@ -36862,6 +36928,18 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
           }
         ],
         "associations": [
@@ -37764,6 +37842,18 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
           }
         ],
         "constraints": [
@@ -40600,6 +40690,30 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
           }
         ],
         "constraints": [
@@ -42720,6 +42834,30 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
           }
         ],
         "constraints": [
@@ -42872,13 +43010,6 @@
             "name": "Fly",
             "hidden": false,
             "targetId": "c619-2086-bbcf-69c9",
-            "primary": false
-          },
-          {
-            "id": "4380-cbff-4460-942e",
-            "name": "Jump Pack",
-            "hidden": false,
-            "targetId": "dda2-bb0a-215e-ad9c",
             "primary": false
           },
           {
@@ -44860,13 +44991,6 @@
             "name": "Fly",
             "hidden": false,
             "targetId": "c619-2086-bbcf-69c9",
-            "primary": false
-          },
-          {
-            "id": "c22a-a27b-61ae-4894",
-            "name": "Jump Pack",
-            "hidden": false,
-            "targetId": "dda2-bb0a-215e-ad9c",
             "primary": false
           },
           {
@@ -47712,6 +47836,12 @@
                 "childName": "Devotees of Destruction"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2337-daa1-6682-b110",
+            "affects": "self.entries.recursive.44ae-a376-590b-6349.profiles.Melee Weapons"
           }
         ]
       },
@@ -47860,11 +47990,11 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "In your shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have [INDIRECT FIRE]."
+                "$text": "Once per battle, during the shooting phase, this unit can use this ability. If it does, until the end of the phase, ranged weapons models in this unit are equipped with have the [INDIRECT FIRE] ability."
               }
             ],
             "id": "1d0e-bd07-97ab-6322",
-            "name": "Warp Rift Firepower (Once per battle, per unit)",
+            "name": "Warp Rift Firepower",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -54670,7 +54800,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -64059,6 +64189,15 @@
             "shared": true,
             "id": "f0d9-ffd9-f705-84c4",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "4bf0-b7bc-81c0-d9e4",
+            "includeChildSelections": true
           }
         ],
         "profiles": [
@@ -65229,6 +65368,22 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4bf0-b7bc-81c0-d9e4",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -65270,6 +65425,15 @@
             "scope": "self",
             "shared": true,
             "id": "9c46-8fea-b511-e24d",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "f4f8-19e6-1ad3-f7ef",
             "includeChildSelections": true
           }
         ],
@@ -65898,6 +66062,22 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f4f8-19e6-1ad3-f7ef",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -65999,6 +66179,54 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "4+",
+            "field": "94d-8a98-cf90-183e",
+            "affects": "self.entries.recursive.02e6-0af0-f900-64f2.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "4+",
+            "field": "94d-8a98-cf90-183e",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "4+",
+            "field": "94d-8a98-cf90-183e",
+            "affects": "self.entries.recursive.14a5-4b2-415a-c1d.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "4+",
+            "field": "94d-8a98-cf90-183e",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
           }
         ],
         "constraints": [
@@ -66120,6 +66348,12 @@
             "hidden": false,
             "targetId": "22a9-60bd-27be-487",
             "primary": false
+          },
+          {
+            "targetId": "bd1d-c1a5-6ca2-c791",
+            "id": "2134-b133-c709-71c2",
+            "primary": false,
+            "name": "Faction: World Eaters"
           }
         ],
         "selectionEntries": [
@@ -67591,6 +67825,12 @@
             "id": "69d7-daa4-15ad-101d",
             "targetId": "8eea-8835-a293-ee22",
             "primary": false
+          },
+          {
+            "targetId": "7002-1fbb-7571-e8e7",
+            "id": "0dc7-af6d-60f2-79ed",
+            "primary": false,
+            "name": "Faction: Thousand Sons"
           }
         ],
         "selectionEntries": [
@@ -69503,6 +69743,12 @@
             "hidden": false,
             "targetId": "3110-244e-ee26-bcea",
             "primary": false
+          },
+          {
+            "targetId": "9888-ddb2-a141-6037",
+            "id": "e8aa-7766-f336-1d90",
+            "primary": false,
+            "name": "Faction: Death Guard"
           }
         ],
         "selectionEntries": [
@@ -102107,6 +102353,30 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
           }
         ],
         "infoLinks": [
@@ -102537,6 +102807,12 @@
             "id": "9fc2-7813-3ae2-ec3c",
             "targetId": "c536-60f4-afed-45ff",
             "primary": false
+          },
+          {
+            "targetId": "55c2-7a26-1990-46f7",
+            "id": "6c17-e7cf-56ea-3a47",
+            "primary": false,
+            "name": "Faction: Emperor's Children"
           }
         ],
         "selectionEntries": [
@@ -107610,6 +107886,30 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.ce4a-6df3-3c24-621b.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "5",
+            "field": "2229-f494-25db-c5d3",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
+          },
+          {
+            "type": "set",
+            "value": "-1",
+            "field": "9ead-8a10-520-de15",
+            "affects": "self.entries.recursive.5541-daf-9f4a-ce3d.profiles.Ranged Weapons"
           }
         ],
         "type": "unit",
@@ -126290,7 +126590,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "Rapid mechanised assaults are a preferred tactic of the Red Corsairs, and this champion excels at them.\n\n^^**HERETIC ASTARTES**^^ model only (excluding Damned models). Each time the bearer’s unit is set up after disembarking from a Transport that has made a Normal move this turn, the bearer’s unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+                        "$text": "HERETIC ASTARTES model only (excluding Damned models). Each time the bearer's unit is set up after disembarking from a Transport that has made a Normal move this turn, the bearer's unit is still eligible to declare a charge.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }

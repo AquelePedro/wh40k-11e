@@ -1595,7 +1595,25 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "model"
+        "type": "model",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "d829-64e7-666a-a5dd",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -1675,7 +1693,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "If this model is your WARLORD, each time your opponent targets a unit from their army with a Stratagem, if that unit is within 12\" of this model, increase the cost of that use of that Stratagem by 1CP.\nDesigner's Note: This ability takes precedence over the Lord of Deceit ability presented in the Balance Dataslate June 2024."
+                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP."
               }
             ],
             "id": "4b18-f7de-620b-3b73",
@@ -2887,6 +2905,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "382-80da-29d9-e165",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -3387,6 +3421,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "40be-d448-295c-f3f3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -4694,6 +4744,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "40be-d448-295c-f3f3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -5676,6 +5742,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "b666-1f95-8d37-b195",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -7323,6 +7405,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "02aa-eefd-b9e7-cf60",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -8575,7 +8673,25 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "model"
+        "type": "model",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9339-36fa-3263-a43a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -8679,6 +8795,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ed0d-bfdc-6e59-9be3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -9382,7 +9514,7 @@
           {
             "characteristics": [
               {
-                "$text": "If one or more models from your army with this ability are on the battlefield when you unleash the Shadow in the Warp, subtract 1 from the Battle-shock test each enemy unit on the battlefield must take as a result.",
+                "$text": "If one or more NEUROTYRANTS from your army are on the battlefield when you unleash the Shadow in the Warp, subtract 1 from the Battle-shock test each enemy unit on the battlefield must take as a result.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -9443,6 +9575,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "121a-3f4d-ee93-d75b",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -9936,6 +10075,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a6db-c649-c89a-f8e2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -10576,6 +10733,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "40be-d448-295c-f3f3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -10790,6 +10963,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c218-9b4a-f0a2-b276",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -11967,6 +12156,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "fe97-15ec-5168-a3a7",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -12031,6 +12236,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "b75f-90ad-6498-d41e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -12566,6 +12787,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "40be-d448-295c-f3f3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -13441,6 +13678,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f9bb-4f4b-931c-681e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -14126,6 +14379,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e8d1-db19-a745-a7d3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -14245,6 +14514,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "bc1f-2c8-e59b-780c",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -14947,6 +15232,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "40be-d448-295c-f3f3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -15588,6 +15889,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "2d33-51f-6394-737",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -16836,6 +17153,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "fced-3884-5051-1bc7",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -17086,7 +17419,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, after this model has shot, select one unit hit by one or more of those attacks. That unit must take a Battle-shock test, subtracting 1 from that test.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. That unit must take a Battle-shock test, subtracting 1 from that test.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -17645,6 +17978,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "bb78-5408-f7fd-ce27",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -17744,6 +18093,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ad18-ee01-c945-cbc5",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -19183,6 +19548,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ec89-1c33-366e-76f6",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -20005,7 +20386,25 @@
         "import": true,
         "name": "Hive Crone",
         "hidden": false,
-        "id": "93aa-dd13-de9d-402b"
+        "id": "93aa-dd13-de9d-402b",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1c54-bbd2-39b3-904e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "entryLinks": [
@@ -20701,7 +21100,25 @@
         "import": true,
         "name": "Harpy",
         "hidden": false,
-        "id": "c679-b06a-750b-e7f7"
+        "id": "c679-b06a-750b-e7f7",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9129-ab99-be36-5f8c",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -21334,7 +21751,25 @@
         "import": true,
         "name": "Sporocyst",
         "hidden": false,
-        "id": "2cdd-3bf1-55e0-7641"
+        "id": "2cdd-3bf1-55e0-7641",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "6a7c-9a10-f2cf-1705",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -21933,7 +22368,25 @@
         "import": true,
         "name": "Psychophage",
         "hidden": false,
-        "id": "b6ac-f091-a018-dab2"
+        "id": "b6ac-f091-a018-dab2",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "5a6e-2317-553a-369a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -22313,6 +22766,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "dd7c-6071-e4bd-169f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -24533,6 +25002,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9f25-cfa0-63a3-e99e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -25418,6 +25903,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f99d-e136-1785-22b7",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -25570,7 +26071,7 @@
                                 "typeId": "95d1-95f-45b4-11d6"
                               },
                               {
-                                "$text": "4",
+                                "$text": "6",
                                 "name": "S",
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
@@ -25767,6 +26268,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a080-e499-e8d4-1b8",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -28494,6 +29011,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "6f2e-72b0-b6b1-a2a7",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -29466,6 +29999,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "2448-b69d-8827-6c61",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -31216,6 +31765,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e6ea-68d7-9d41-3f3b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -32187,6 +32754,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9d91-a22c-4a61-9daa",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },

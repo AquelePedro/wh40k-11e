@@ -2487,55 +2487,11 @@
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
                 ],
-                "name": "➤ Storm of the Emperor’s Wrath",
+                "name": "Storm of the Emperor’s Wrath",
                 "typeId": "f77d-b953-8fa4-b762",
                 "typeName": "Ranged Weapons",
                 "hidden": false,
                 "id": "dcf9-9637-5df4-dc5e"
-              },
-              {
-                "characteristics": [
-                  {
-                    "$text": "18\"",
-                    "name": "Range",
-                    "typeId": "9896-9419-16a1-92fc"
-                  },
-                  {
-                    "$text": "2D6",
-                    "name": "A",
-                    "typeId": "3bb-c35f-f54-fb08"
-                  },
-                  {
-                    "$text": "2+",
-                    "name": "BS",
-                    "typeId": "94d-8a98-cf90-183e"
-                  },
-                  {
-                    "$text": "6",
-                    "name": "S",
-                    "typeId": "2229-f494-25db-c5d3"
-                  },
-                  {
-                    "$text": "-2",
-                    "name": "AP",
-                    "typeId": "9ead-8a10-520-de15"
-                  },
-                  {
-                    "$text": "2",
-                    "name": "D",
-                    "typeId": "a354-c1c8-a745-f9e3"
-                  },
-                  {
-                    "$text": "Blast, Hazardous, Psychic",
-                    "name": "Keywords",
-                    "typeId": "7f1b-8591-2fcf-d01c"
-                  }
-                ],
-                "name": "➤ Storm of the Emperor’s Wrath - Focused Witchfire",
-                "typeId": "f77d-b953-8fa4-b762",
-                "typeName": "Ranged Weapons",
-                "hidden": false,
-                "id": "72f9-1db7-ac4d-9fe2"
               }
             ],
             "infoLinks": [
@@ -8233,6 +8189,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Transhuman Strategist",
+            "id": "249a-35bd-b624-7268",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "3aa3-2b6b-e541-ed1c"
           }
         ],
         "constraints": [
@@ -9046,7 +9009,7 @@
                     "typeId": "914c-b413-91e3-a132"
                   },
                   {
-                    "$text": "4",
+                    "$text": "5",
                     "name": "A",
                     "typeId": "2337-daa1-6682-b110"
                   },
@@ -9090,7 +9053,7 @@
                     "typeId": "914c-b413-91e3-a132"
                   },
                   {
-                    "$text": "6",
+                    "$text": "7",
                     "name": "A",
                     "typeId": "2337-daa1-6682-b110"
                   },
@@ -9100,7 +9063,7 @@
                     "typeId": "95d1-95f-45b4-11d6"
                   },
                   {
-                    "$text": "5",
+                    "$text": "6",
                     "name": "S",
                     "typeId": "ab33-d393-96ce-ccba"
                   },
@@ -9159,7 +9122,7 @@
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "Sustained Hits 1",
+                    "$text": "Sustained Hits 1: Infantry",
                     "name": "Keywords",
                     "typeId": "893f-9000-ccf7-648e"
                   }
@@ -9361,7 +9324,7 @@
         "constraints": [
           {
             "type": "max",
-            "value": 3,
+            "value": 1,
             "field": "selections",
             "scope": "roster",
             "shared": true,
@@ -10026,6 +9989,12 @@
             "id": "7ccf-3269-1dc5-2655",
             "primary": false,
             "name": "Faction: Ultramarines"
+          },
+          {
+            "targetId": "6e7-40c-58d9-e402",
+            "id": "25ec-596b-040a-e10a",
+            "primary": false,
+            "name": "Faction: Adeptus Astartes"
           }
         ],
         "infoLinks": [
@@ -12039,12 +12008,6 @@
             "name": "Epic Hero"
           },
           {
-            "targetId": "5a61-81ac-eb7c-a87e",
-            "id": "a59b-a604-e71d-1d76",
-            "primary": false,
-            "name": "Grenades"
-          },
-          {
             "targetId": "aff3-d6a3-2a95-9dc",
             "id": "a6b2-b6c8-1c45-35c2",
             "primary": false,
@@ -12073,6 +12036,12 @@
             "id": "529f-df58-fec8-5c90",
             "primary": false,
             "name": "Wardens of Ultramar"
+          },
+          {
+            "targetId": "e33d-891d-33aa-e9bf",
+            "id": "aee5-a3d7-d424-7c10",
+            "primary": false,
+            "name": "Explosives"
           }
         ],
         "costs": [

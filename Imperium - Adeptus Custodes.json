@@ -8878,7 +8878,7 @@
               }
             ],
             "id": "df6a-c9a7-bfc1-5cf9",
-            "name": "Sweeping Advance",
+            "name": "Sweeping Advance (Once per battle, per unit)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -19757,6 +19757,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "15b7-464e-cd27-cb1f"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "7ff8-c27e-2c5b-56f7"
           }
         ],
         "infoLinks": [
@@ -20464,6 +20478,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "f69e-62b8-bbd8-61d8"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "f757-1c50-cd35-7499"
           }
         ],
         "infoLinks": [
@@ -20501,13 +20529,6 @@
             "type": "rule",
             "id": "6186-e7b4-fc21-2e6a",
             "targetId": "66bc-a5d0-8364-e313"
-          },
-          {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "45c8-46ae-d108-34c6",
-            "targetId": "4111-46b9-e41b-ef7e"
           }
         ],
         "categoryLinks": [
@@ -22045,13 +22066,13 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 5, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "6070-91c7-6463-31cd",
-            "name": "Damaged: 1-5 wounds remaining",
+            "name": "Damaged 5",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -22688,13 +22709,13 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 5, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "c0e2-de2c-19fb-6a94",
-            "name": "Damaged: 1-5 Wounds Remaining",
+            "name": "Damaged 5",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -23607,13 +23628,13 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 6, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "d4ab-7165-234f-e7fc",
-            "name": "Damaged: 1-6 Wounds Remaining",
+            "name": "Damaged 6",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -24264,13 +24285,13 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 7, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "95ab-e37b-58cb-a0a2",
-            "name": "Damaged: 1-7 wounds remaining",
+            "name": "Damaged 7",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -25145,13 +25166,13 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 7, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "2eb0-f0e2-258d-8fbb",
-            "name": "Damaged: 1-7 wounds remaining",
+            "name": "Damaged 7",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -30058,13 +30079,13 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 5, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "d4f3-cdaf-6130-0604",
-            "name": "Damaged: 1-5 wounds remaining",
+            "name": "Damaged 5",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"

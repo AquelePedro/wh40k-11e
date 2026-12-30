@@ -1377,7 +1377,7 @@
         "constraints": [
           {
             "type": "max",
-            "value": 6,
+            "value": 3,
             "field": "selections",
             "scope": "roster",
             "shared": true,
@@ -1514,6 +1514,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9a4f-64e1-6ace-8796",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -2200,7 +2216,7 @@
         "constraints": [
           {
             "type": "max",
-            "value": 6,
+            "value": 3,
             "field": "selections",
             "scope": "roster",
             "shared": true,
@@ -2343,6 +2359,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9a4f-64e1-6ace-8796",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -3178,6 +3210,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1964-e513-f73-b38b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -4019,6 +4067,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1964-e513-f73-b38b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -4676,6 +4740,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1964-e513-f73-b38b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -5630,6 +5710,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1964-e513-f73-b38b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -6712,6 +6808,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1964-e513-f73-b38b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -7717,6 +7829,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1964-e513-f73-b38b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -8260,6 +8388,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1964-e513-f73-b38b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -9233,6 +9377,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1964-e513-f73-b38b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -11047,6 +11207,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "5e65-5db0-dbbb-73ac",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -12691,6 +12867,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "8c14-ffe1-d6bf-e209",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -13286,6 +13478,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "5ceb-841e-891c-8add",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -14102,6 +14310,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7f6a-8587-b1b4-f3e2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -14959,6 +15183,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "6798-aa98-bf7e-b9a6",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -16141,6 +16381,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "d679-43ae-5992-24da",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -17610,6 +17866,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "484c-caea-7c1b-c9c2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -18604,6 +18876,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "d499-5ba8-9b40-3c13",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -19000,7 +19288,7 @@
         "constraints": [
           {
             "type": "max",
-            "value": 6,
+            "value": 3,
             "field": "selections",
             "scope": "roster",
             "shared": true,
@@ -19967,6 +20255,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "542e-97b1-e173-f5b4",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -21133,6 +21437,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "2e4a-a8c6-e1b0-b15d",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -22563,6 +22883,22 @@
             "type": "set-primary",
             "value": "887b-ab87-92a2-20f5",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ebac-a942-ffd8-2235",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -25310,7 +25646,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Imperial Knights^^** model only. When the bearer ends a Charge move, it can use this Enhancement. If it does, this Enhancement is expended, the each enemy unit within Engagement Range of the bearer must take a Battle-shock test, subtracting 1 from the result.",
+                        "$text": "IMPERIAL KNIGHTS model only. When the bearer ends a Charge move, it can use this Enhancement. If it does, this Enhancement is expended, then each enemy unit within Engagement Range of the bearer must take a Battle-shock test, subtracting 1 from the result.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -25498,7 +25834,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Imperial Knights^^** model only. When the bearer is selected to fight, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, melee equipped by the bearer have the **[SUSTAINED HITS 2]** ability.",
+                        "$text": "IMPERIAL KNIGHTS model only. When the bearer is selected to fight, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, melee weapons equipped by the bearer have the [sustained hits 2] ability.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -25654,7 +25990,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Imperial Knights^^** model only. While two or more **^^Armiger^^** models are under the effects of the bearer's Bondsman ability, once per turn, you can target one of those **^^Armiger^^** models with the Counter-offensive Stratagem for 0CP.",
+                        "$text": "IMPERIAL KNIGHTS model only. While two or more Armiger models arc under the effects of the bearer's Bondsman ability, once per turn, you can target one of those ARMIGER models with the Counter-offensive Stratagem for 0CP.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -27370,7 +27706,7 @@
           {
             "rules": [
               {
-                "description": "At the start of your turn, if your current Oath is fulfilled, determine an additional Oath, with the exception that you cannot select a Deed or Quality you have already selected (if you are randomly selecting the Deed and/or Quality and roll any result that you have already selected, select a Deed or Quality you have not already selected instead). If you cannot determine an additional Oath because you have already selected each Deed and each Quality, do not determine an additional Oath.\n\nThe Qualities from Oaths you have fulfilled continue to apply to all models in your army with the Code Chivalric ability. When the Deed for an additional Oath is completed, you instead gain 1CP, regardless of how you selected the Deed or Quality.",
+                "description": "At the start of your turn, if your current Oath is fulfilled, determine an additional Oath as described here, with the exception that you cannot select a Deed or Quality you have already selected (if you are randomly selecting the Deed and/or Quality and roll any result that you have already selected, select a Deed or Quality you have not already selected instead). If you cannot determine an additional Oath because you have already selected each Deed and each Quality, do not determine an additional Oath.\nThe Qualities from Oaths you have fulfilled continue to apply to all models in your army with the Code Chivalric ability. When the Deed for an additional Oath is completed, you instead gain 1CP, regardless of how you selected the Deed or Quality.",
                 "name": "Heroes of Legend",
                 "id": "310a-eb31-9066-259b",
                 "hidden": false

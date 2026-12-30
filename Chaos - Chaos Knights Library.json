@@ -3369,7 +3369,7 @@
           {
             "characteristics": [
               {
-                "$text": "You can re-roll Advance and Charge rolls made for this model.",
+                "$text": "You can re-roll Advance and Charge rolls made for this unit.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -5840,7 +5840,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model is selected to shoot or fight, you can re-roll one Hit roll or you can re-roll one Wound roll when resolving those attacks.",
+                "$text": "Each time this unit is selected to shoot or fight, you can re-roll one Hit roll or you can re-roll one Wound roll when resolving those attacks.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -13616,7 +13616,7 @@
               {
                 "rules": [
                   {
-                    "description": "Improve the Objective Control characteristic of ^^**Chaos Knight Character^^** models from your army by 2. In addition, once per battle round, if your ^^**Warlord^^** is on the battlefield, you can use the Claimed for the Dark Gods Stratagem for 0CP.",
+                    "description": "Improve the Objective Control characteristic of Chaos Knights Character models from your army by 2. In addition, once per battle round, if your WARLORD is on the battlefield, you can use the Claimed for the Dark Gods Stratagem for 0CP.",
                     "name": "Tyrannical Court",
                     "id": "3a52-269a-4a26-f018",
                     "hidden": false
@@ -13848,7 +13848,7 @@
               {
                 "rules": [
                   {
-                    "description": "If a ^^**TITANIC CHAOS KNIGHTS**^^ unit from your army has an Aura ability that affects friendly ^^**WAR DOG**^^ units, while one or more friendly ^^**WAR DOG**^^ models are within range of that ^^**TITANIC CHAOS KNIGHTS**^^ unit’s Aura ability, that ^^**TITANIC CHAOS KNIGHTS**^^ unit is affected by that Aura ability as well.\n\n**Example:** One or more friendly ^^**WAR DOG**^^ models are within 9” of a ^^**KNIGHT DESECRATOR**^^ when it is selected to shoot. As a result, the ^^**KNIGHT DESECRATOR**^^ Taskmaster ability also affects itself, even though it does not have the ^^**WAR DOG**^^ keyword, so each time that ^^**KNIGHT DESECRATOR**^^ makes a ranged attack, Hit rolls of 1 are re-rolled.",
+                    "description": "If a Titanic Chaos Knights unit from your army has an Aura ability that affects friendly War Dog units, while one or more friendly WAR DOG models are within range of that TITANIC CHAOS KNIGHTS unit's Aura ability, that TITANIC CHAOS KNIGHTS unit is affected by that Aura ability as well.\nExample: One or more friendly WAR DOG models are within 9\" of a Knight Desecrator when it is selected to shoot. As a result, the KNIGHT DESECRATOR's Taskmaster ability also affects itself, even though it does not have the WAR DOG keyword, so each time that KNIGHT DESECRATOR makes a ranged attack, Hit rolls of 1 are re-rolled.",
                     "name": "Masters of the Pack",
                     "id": "a9a1-45c1-9b4a-e8db",
                     "hidden": false
@@ -20498,6 +20498,12 @@
             "id": "91a8-01c6-01aa-7c28",
             "targetId": "b927-8eeb-7cc3-8dec",
             "primary": false
+          },
+          {
+            "targetId": "bb67-f191-6562-acc7",
+            "id": "2a07-4843-c184-16b4",
+            "primary": false,
+            "name": "Faction: Chaos Knights"
           }
         ],
         "selectionEntryGroups": [

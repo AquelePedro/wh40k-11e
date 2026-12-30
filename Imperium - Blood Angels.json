@@ -527,6 +527,22 @@
             "scope": "root-entry",
             "type": "replace",
             "value": ""
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "pa4a-4267-eed3-c9d5",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "name": "Blood Angels Chaplain with Jump Pack",
@@ -717,12 +733,6 @@
             "id": "fc44-41f9-326d-2178",
             "primary": false,
             "name": "Infantry"
-          },
-          {
-            "targetId": "5a61-81ac-eb7c-a87e",
-            "id": "333-3750-4e57-1ac7",
-            "primary": false,
-            "name": "Grenades"
           },
           {
             "targetId": "c619-2086-bbcf-69c9",
@@ -1257,13 +1267,6 @@
             "targetId": "3b76-4053-ece9-6e7d"
           },
           {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "9351-f221-b8f7-ad3",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
-          {
             "modifiers": [
               {
                 "type": "append",
@@ -1336,6 +1339,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "acf-498-6031-bf2f"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "4a5f-ca24-2497-f905"
           }
         ],
         "entryLinks": [
@@ -2196,6 +2213,22 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "8ebc-45bb-9bb4-1b2b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -8228,6 +8261,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9b2e-0e52-83e9-d072",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -12333,6 +12382,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e74-7290-177d-cfc1",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "selectionEntries": [],
@@ -13255,6 +13320,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e307-825-e350-b927",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -13266,6 +13349,15 @@
             "scope": "parent",
             "shared": true,
             "id": "f8a8-20a9-9ba4-1851"
+          },
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "3005-6e9b-6cdc-51f7",
+            "includeChildSelections": true
           }
         ],
         "infoLinks": [
@@ -15438,7 +15530,7 @@
             "targetId": "db19-dee7-9530-ef0e"
           },
           {
-            "name": "Finest Hour",
+            "name": "Finest Hour (Once per battle, per unit)",
             "id": "d2dd-00bd-2593-14d1",
             "hidden": false,
             "type": "profile",
@@ -16322,6 +16414,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "abda-065a-5c2d-81f2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -17030,6 +17140,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "bee7-3acc-c022-8b93",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -17959,6 +18087,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "6bae-27b1-19eb-d2ac",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -20247,6 +20391,22 @@
             "type": "set",
             "value": 6,
             "field": "d4b4-df13-559a-8e76"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "d4b4-df13-559a-8e76",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -20565,6 +20725,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "973b-a866-fedb-54d7"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "e11a-19f3-cbc3-3e39"
           }
         ],
         "infoLinks": [
@@ -20595,13 +20769,6 @@
             "hidden": false,
             "type": "rule",
             "targetId": "9bf4-280f-bbe2-6fbb"
-          },
-          {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "id": "5841-c934-8d28-38b1",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "ee64-aaaf-75df-8da9"
           },
           {
             "name": "Black Rage",
@@ -21361,6 +21528,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0057-8aa9-b175-9c5b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }

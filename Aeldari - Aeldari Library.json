@@ -3172,6 +3172,12 @@
             "id": "fa12-e494-7241-d390",
             "targetId": "1556-9b56-fba6-4370",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "b613-6e5f-3ae5-52bc",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntryGroups": [
@@ -4291,6 +4297,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -4782,6 +4804,12 @@
             "id": "526c-8841-9397-2ed7",
             "targetId": "1556-9b56-fba6-4370",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "2035-8df5-d153-c2ab",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntryGroups": [
@@ -5931,6 +5959,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -7585,6 +7629,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -7686,6 +7746,12 @@
             "id": "d9fd-f394-af71-4e84",
             "primary": false,
             "name": "Corsairs and Travelling Players"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "001c-617a-35c2-68f4",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntryGroups": [
@@ -9507,6 +9573,22 @@
             "type": "add",
             "value": "13bf-2bee-3ae0-b414",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -9600,6 +9682,12 @@
             "id": "9e7b-24a2-134a-c3d6",
             "primary": false,
             "name": "Corsairs and Travelling Players"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "d90c-da98-b731-f3f8",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntryGroups": [
@@ -12675,6 +12763,12 @@
             "id": "8610-d817-6002-e6a8",
             "targetId": "b927-8eeb-7cc3-8dec",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "ed48-0dfc-9de5-97c1",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntryGroups": [
@@ -13158,6 +13252,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -13445,6 +13555,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -13509,6 +13635,12 @@
             "hidden": false,
             "targetId": "df53-1c0a-7da2-5ad1",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "2849-d9a0-839b-fc8a",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntryGroups": [
@@ -15532,6 +15664,22 @@
             "type": "set",
             "value": 3,
             "field": "9dfb-fc9f-c911-9678"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "25f8-be58-e72e-6e57",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -15972,6 +16120,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -16027,6 +16191,12 @@
             "hidden": false,
             "targetId": "df53-1c0a-7da2-5ad1",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "723a-a366-9b7d-1845",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -18134,6 +18304,12 @@
             "id": "6e05-d6b1-a6e7-4633",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "f17a-5703-cc0f-868a",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -18712,6 +18888,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "d4a8-c18f-837f-7f78",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -19009,6 +19201,12 @@
             "id": "16a1-8436-2933-59a6",
             "targetId": "1556-9b56-fba6-4370",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "57e6-b010-ea02-d4c7",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -19841,6 +20039,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4556-68da-0b62-ef7a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -20191,6 +20405,12 @@
             "id": "d2a9-ca62-5134-4c06",
             "targetId": "1556-9b56-fba6-4370",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "7634-c2ca-9c94-6d05",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -21003,6 +21223,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -21261,15 +21497,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "f52d-1814-7d66-1f7b",
-                    "childName": "Warlock Skyrunners",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "592a-b255-6c58-19ec",
                     "childName": "Windriders",
                     "field": "selections",
@@ -21387,6 +21614,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -21442,6 +21685,12 @@
             "hidden": false,
             "targetId": "df53-1c0a-7da2-5ad1",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "5c74-614d-6d3f-d23c",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -22761,6 +23010,12 @@
             "id": "cb75-a941-a762-e644",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "efb4-60e9-c961-8bc3",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -23400,6 +23655,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -24458,6 +24729,12 @@
             "id": "4e82-9ba2-e861-3ed2",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "0677-708b-2b33-52b9",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -24789,6 +25066,22 @@
             "type": "set",
             "value": 3,
             "field": "c312-7a4e-3c9e-d35a"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -25128,6 +25421,12 @@
             "id": "6233-ca61-beb9-c6a9",
             "targetId": "b927-8eeb-7cc3-8dec",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "ba7f-e8f1-925b-2210",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -25270,6 +25569,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -25703,6 +26018,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -25751,6 +26082,12 @@
             "hidden": false,
             "targetId": "df53-1c0a-7da2-5ad1",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "e9a6-5459-728d-46cb",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -30135,6 +30472,12 @@
             "id": "7dd7-62a6-7df7-fe66",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "329b-5388-f3e2-8a86",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -30734,6 +31077,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -31049,6 +31408,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -31084,6 +31459,12 @@
             "id": "81f1-ad1d-6bde-0093",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "548d-f5f9-1177-ba89",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -32691,6 +33072,22 @@
             "type": "set",
             "value": 3,
             "field": "a035-be6e-0649-ca0c"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "25f8-be58-e72e-6e57",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -32991,6 +33388,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -33046,6 +33459,12 @@
             "hidden": false,
             "targetId": "df53-1c0a-7da2-5ad1",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "2649-53d3-bebe-a7cf",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -34359,6 +34778,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -34401,6 +34836,12 @@
             "id": "ebcb-c4d8-644a-0cac",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "4589-b4d5-dad6-49ca",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -35124,6 +35565,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -36749,6 +37206,12 @@
             "id": "8f6c-eeb6-5261-ad08",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "d2ea-7da2-1c26-deb7",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -37083,6 +37546,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -37763,6 +38242,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -38189,6 +38684,12 @@
             "id": "353e-abc2-0791-39d5",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "6498-1340-e719-65cc",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -38897,6 +39398,22 @@
             "type": "set",
             "value": 3,
             "field": "c312-7a4e-3c9e-d35a"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -39229,6 +39746,22 @@
             "type": "set",
             "value": 1,
             "field": "8f4a-1c6c-bd7c-25ff"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -39277,6 +39810,12 @@
             "hidden": false,
             "targetId": "df53-1c0a-7da2-5ad1",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "19f2-954d-d1b2-a1f0",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -40686,6 +41225,12 @@
             "id": "18ee-f5db-b7be-2f9a",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "7a98-7d17-4c54-6a7b",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -40846,6 +41391,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -41391,6 +41952,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -41459,6 +42036,12 @@
             "hidden": false,
             "targetId": "df53-1c0a-7da2-5ad1",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "6642-1fea-ebc7-6003",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -45879,6 +46462,22 @@
             "type": "set-primary",
             "value": "e338-111e-d0c6-b687",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -47169,6 +47768,22 @@
             "type": "set",
             "value": 3,
             "field": "758c-6fd4-8f13-4a75"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "25f8-be58-e72e-6e57",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -48063,6 +48678,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -48359,6 +48990,12 @@
             "id": "04b0-d71b-4b41-75a6",
             "targetId": "7dcd-7f61-69a7-0294",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "9068-864f-30c0-ce53",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -48428,6 +49065,22 @@
             "type": "set",
             "value": 1,
             "field": "aa83-44e2-b45f-7d08"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "5d21-333b-0049-ae85",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -49200,6 +49853,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -49262,6 +49931,12 @@
             "hidden": false,
             "targetId": "f7ab-629d-0c79-63a9",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "a336-895c-ee7e-0fef",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -50167,6 +50842,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -50228,6 +50919,12 @@
             "hidden": false,
             "targetId": "df53-1c0a-7da2-5ad1",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "9250-8603-6b28-4fb1",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -51641,6 +52338,12 @@
             "id": "b24d-ace6-d732-58d7",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "6f8a-471b-c1e2-69e3",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -52657,6 +53360,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -53228,6 +53947,12 @@
             "id": "b90d-32ed-de03-0efd",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "6532-f821-0795-d39b",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntryGroups": [
@@ -53830,6 +54555,22 @@
             "type": "set",
             "value": 6,
             "field": "a2c9-1821-93ce-3900"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -54154,6 +54895,12 @@
             "id": "d300-e956-ce0a-b21a",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "0067-af6f-d52a-960d",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -54919,6 +55666,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -55220,6 +55983,12 @@
             "id": "bada-e1fc-f302-cf33",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "1d3d-38e4-a9a2-05c9",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -56341,6 +57110,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -56673,6 +57458,22 @@
             "type": "set",
             "value": 6,
             "field": "a2c9-1821-93ce-3900"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -56715,6 +57516,12 @@
             "id": "afc7-a356-5e26-e6f9",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "57c6-cd5b-ff83-9593",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntries": [
@@ -58308,6 +59115,22 @@
             "type": "set",
             "value": 6,
             "field": "a2c9-1821-93ce-3900"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -58350,6 +59173,12 @@
             "id": "8b60-dd47-8e2a-4d76",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "b05b-0edc-a2a4-8095",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -60175,6 +61004,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "b38e-81e-cce2-16c",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -62768,6 +63615,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4c4f-762d-28a3-8adb",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -63899,7 +64762,7 @@
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ],
-                "name": "➤ The Executioner's demiklaives - Dual Blades",
+                "name": "➤ Executioner's demiklaives - dual blades",
                 "typeId": "8a40-4aaa-c780-9046",
                 "typeName": "Melee Weapons",
                 "hidden": false,
@@ -63943,7 +64806,7 @@
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ],
-                "name": "➤ The Executioner's demiklaives - Single Blade",
+                "name": "➤ Executioner's demiklaives - single blade",
                 "typeId": "8a40-4aaa-c780-9046",
                 "typeName": "Melee Weapons",
                 "hidden": false,
@@ -65592,6 +66455,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9fd2-80d2-ff8b-9879",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -65668,6 +66549,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9283-4d50-27c9-6a08",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -67349,6 +68246,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ce67-e35b-8b43-f729",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -70311,7 +71224,25 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "unit"
+        "type": "unit",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 4,
+            "field": "cfa9-883b-67f1-e041",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -70845,6 +71776,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "3550-c949-9288-d31a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -72352,6 +73299,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "85af-66d0-1811-e9c1",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -73119,6 +74082,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "d290-13ee-0dab-946a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -73786,7 +74765,7 @@
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ],
-                    "name": "➤ Razorwing Missiles - Neurotoxin Missiles",
+                    "name": "➤ Razorwing missiles - necrotoxin missiles",
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
@@ -74320,6 +75299,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "d8c4-6888-9cb1-3152",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -74647,6 +75642,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "37fd-7409-ad44-88bf",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -76948,6 +77959,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ea17-1e2d-7158-a3f1",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -79420,6 +80447,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "5bdf-4ffb-fd6b-7d9e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -79497,6 +80540,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a990-8f09-e1e0-8f1",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -81670,7 +82729,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Movement phase, when you select this model to Advance, you can spend 1 Pain token to Empower this model. While Empowered, units can disembark from this model after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
+                "$text": "In your Movement phase, when you select this model to Advance, you can spend 1 Pain token to Empower this model. While Empowered, units can disembark from this model after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally in the remainder of the turn.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -82139,6 +83198,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "1c2b-fcf2-11d3-5d5e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -83124,6 +84199,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "3fd3-36c0-a6fa-6e6f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -83410,6 +84501,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "c934-e675-a26d-f3b8",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -85877,7 +86984,25 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "unit"
+        "type": "unit",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 4,
+            "field": "9eb4-b813-9d40-25a5",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -92627,6 +93752,12 @@
             "id": "4c99-4d46-1923-da78",
             "primary": false,
             "name": "Wraith Construct"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "7246-8d21-f3ab-2761",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "profiles": [
@@ -92783,6 +93914,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -94180,6 +95327,12 @@
             "id": "6a3c-0221-6008-7f4d",
             "primary": false,
             "name": "Aeldari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "b1f8-8d10-4618-da76",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "profiles": [
@@ -94896,6 +96049,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a2c9-1821-93ce-3900",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -109574,6 +110743,12 @@
             "hidden": false,
             "targetId": "f7ab-629d-0c79-63a9",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "c91d-8c8e-6f9d-b8c2",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -109738,6 +110913,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "59db-8b35-d0a9-ab2f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -111631,6 +112822,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "3a66-31c2-75b8-3cfc",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -112979,6 +114186,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1e31-feba-0ddf-7908",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -113040,6 +114263,12 @@
             "id": "e3f3-42eb-061f-39c0",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "6263-8d8a-c70e-da72",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "entryLinks": [
@@ -113392,6 +114621,12 @@
             "id": "8bef-a05c-2f46-5b3d",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "a603-9cf6-4ee1-2498",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -113511,6 +114746,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "235e-9e60-39d1-3237",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -113972,6 +115223,12 @@
             "id": "be3f-547e-8a8c-6e92",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "6512-8376-95a8-d17c",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -114076,6 +115333,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "2d40-d155-d84f-72a9",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -115400,6 +116673,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0789-e99d-1b98-78f8",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -115454,6 +116743,12 @@
             "id": "aa99-bf26-dd9b-3c58",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "bac7-c802-9acf-be7a",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "entryLinks": [
@@ -115871,6 +117166,12 @@
             "id": "1029-ad0a-f680-8fe2",
             "primary": false,
             "name": "Ynnari"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "2c4c-1bc6-c0fb-9553",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "costs": [
@@ -116580,6 +117881,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0e35-92b8-b0ff-c502",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -117445,6 +118762,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "dd59-d1e5-2e11-ee1f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -119010,6 +120343,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "0fd4-911c-b4a1-ef68",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -119823,7 +121172,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time an enemy unit (excluding Monsters and Vehicles) within Engagement Range of one or more units from your army with this ability is selected to Fall Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.",
+                "$text": "Each time an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of one or more units from your army with this ability is selected to Fall Back, models in that enemy unit must take Desperate Escape tests as if their unit was Battle-shocked. When doing so, if that enemy unit is also Battle-shocked by other means, subtract 1 from each of those Desperate Escape tests.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -119928,6 +121277,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "bcf6-1722-6798-063f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -120234,6 +121599,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a473-ac7a-7dd7-3d34",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -120311,7 +121692,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units from your army with this ability must take a Battle-shock test.",
+                "$text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units with this ability must take a Battle-shock test.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -121115,6 +122496,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "811d-cb67-f345-4b9a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -123800,6 +125197,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "5df1-f318-e1c4-c703",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -124745,6 +126158,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "3dae-8e19-3962-e4fd",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -128898,6 +130327,35 @@
               }
             ]
           }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "f120-0a79-9c52-d58a",
+            "includeChildSelections": true
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f120-0a79-9c52-d58a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -128940,7 +130398,7 @@
                 "typeId": "893f-9000-ccf7-648e"
               }
             ],
-            "name": "Torturer’s tools",
+            "name": "Torturer's tool",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -129031,6 +130489,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0052-350b-61a9-d5d1",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -133355,6 +134829,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9cfd-6bbe-4dbc-39d6",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -133432,6 +134922,12 @@
             "id": "28ee-d785-cbdb-f393",
             "primary": false,
             "name": "Smoke"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "8363-f6c4-865d-b36c",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "entryLinks": [
@@ -133720,6 +135216,12 @@
             "id": "d33d-0a59-a050-d29d",
             "primary": false,
             "name": "Faction: Asuryani"
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "7b54-829d-2334-9ea0",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "entryLinks": [
@@ -135233,6 +136735,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "facf-2836-8269-6403",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -139869,6 +141387,12 @@
             "id": "8cac-6ec1-cac9-06d6",
             "targetId": "4271-78ce-ea65-76a9",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "d95b-0c66-43cf-6c87",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntries": [
@@ -140322,6 +141846,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "8ae3-86e6-9a75-4ac0",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -140482,6 +142022,12 @@
             "id": "580f-5f10-c06a-acf5",
             "targetId": "d7af-c61e-0cc6-d756",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "4b48-722f-6698-7b26",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntries": [
@@ -141102,6 +142648,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "2304-f53e-f8f0-ec43",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -141275,6 +142839,12 @@
             "id": "e100-ee51-acb6-5833",
             "targetId": "564d-00e3-1afd-2abe",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "f5fb-d87f-66b1-d5cc",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntries": [
@@ -141659,6 +143229,24 @@
             "id": "b0f7-8807-611e-52d1",
             "includeChildSelections": true
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a05e-7f3c-56e9-0b9f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -141811,6 +143399,12 @@
             "id": "64c1-77ee-7d55-a183",
             "targetId": "205e-d5d5-0743-f478",
             "primary": false
+          },
+          {
+            "targetId": "9a21-190a-9d31-35d2",
+            "id": "066e-c321-0616-76ba",
+            "primary": false,
+            "name": "Faction: Ynnari"
           }
         ],
         "selectionEntries": [
@@ -142666,6 +144260,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c05b-04f8-f601-0d74",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "costs": [
@@ -143351,7 +144961,7 @@
           {
             "rules": [
               {
-                "description": "Each time a ^^**Drukhari**^^ unit from your army disembarks from a ^^**Transport**^^, until the end of the turn:\nRanged weapons equipped by models in that disembarking units have the ^^**[Ignores Cover]**^^ ability.\nMelee weapons equipped by models in that disembarking unit have the ^^**[Lance]**^^ ability.",
+                "description": "Each time a Drukhari unit from your army disembarks from a Transport, until the end of the turn:\n■ Ranged weapons equipped by models in that disembarking unit have the [ignores cover] ability.\n■ Melee weapons equipped by models in that disembarking unit have the [lance] ability.",
                 "name": "Rain of Cruelty",
                 "hidden": false,
                 "id": "c662-6c60-3e77-889e"
@@ -143745,7 +145355,7 @@
           {
             "rules": [
               {
-                "description": "Each time an Asuryani Psyker model from your army is destroyed by an enemy unit, that unit gains a Vengeful Dead token. Each time a Wraith Construct model from your army makes an attack that targets a unit with one or more Vengeful Dead tokens, add 1 to the Hit roll and add 1 to the Wound roll.\nAsuryani Psyker models from your army have the following ability:\nSpirit Guides (Aura): while a Wraithblades, Wraithguard or Wraithlord unit from your army is within 12\" of this model, that unit has the Battle Focus ability.\n\n\nWraithblades and Wraithguard units from your army gains the Battleline keyword.",
+                "description": "Each time an Asuryani Psyker model from your army is destroyed by an enemy unit, that enemy unit gains a Vengeful Dead token. Each time a Wraith Construct model from your army makes an attack that targets a unit with one or more Vengeful Dead tokens, add 1 to the Hit roll and add 1 to the Wound roll.\nASURYANI PSYKER models from your army have the following ability:\nSpirit Guides (Aura): While a Wraithblades, Wraithguard or Wraithlord unit from your army is within 12\" of this model, that unit has the Battle Focus ability.\nKEYWORDS\nWRAITHBLADES and WRAITHGUARD units from your army gain the BATTLELINE keyword.",
                 "name": "Shepherds of the Dead",
                 "id": "050c-5c05-99bc-905a",
                 "hidden": false
@@ -150242,7 +151852,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Autarch^^** or **^^Autarch Wayleaper^^** model only. Add 1 to the Damage characteristics of melee weapons equipped by the bearer, and those weapons have the **[PRECISION]** ability.",
+                        "$text": "Autarch or Autarch Wayleaper model only. Add 1 to the Damage characteristic of melee weapons equipped by the bearer, and those weapons have the [precision] ability.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -151262,7 +152872,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "Troupe Master model only. Each time the bearer's unit ends a Charge move, select one enemy unit within Engagement Range of the bearer's unit, then roll one D6 for each model in the bearer's unit that is within Engagment Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+                        "$text": "Troupe Master model only. Each time the bearer's unit ends a Charge move, select one enemy unit within Engagement Range of the bearer's unit, then roll one D6 for each model in the bearer's unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -151459,7 +153069,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "Death Jester model only. Each time the bearer makes an attack that targets a unit that is below Half-strength, each successful Hit scores a Critical Hit.",
+                        "$text": "Death Jester model only. Each time the bearer makes an attack that targets a unit that is Below Half-strength, each successful Hit roll scores a Critical Hit.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -154194,7 +155804,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "Spiritseer model only. In your Command phase, select one friendly Wraith Construct unit within 12\" of the bearer. Until the start of your next Command phase, add 1 to the Objective Control characteristic of Infanty models in that unit and add 3 to the Objective Control characteristic of Monster models in that unit.",
+                        "$text": "Spiritseer model only. In your Command phase, select one friendly Wraith Construct unit within 12\" of the bearer. Until the start of your next Command phase, add 1 to the Objective Control characteristic of INFANTRY models in that unit and add 3 to the Objective Control characteristic of MONSTER models in that unit.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -154933,7 +156543,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "^^Asuryani^^ model only. The first time the bearer is destroyed, remove it from play, then, at the end of the phase, roll one D6: on a 2+, set the bearer back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of one of more enemy units, with its full wounds remaining.",
+                        "$text": "Asuryani model only. The first time the bearer is destroyed, remove it from play, then, at the end of the phase, roll one D6: on a 2+, set the bearer back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of one or more enemy units, with its full wounds remaining.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -156058,7 +157668,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "^^**Haemonculus**^^ model only. Add 3\" to the range of the bearer's Fear Incarnate ability, and each time a friendly ^^**Drukhari**^^ within 9\" of the bearer fails a Battle-shock test or is destroyed, roll one D6; on a 4+, you gain 1 Pain token.",
+                        "$text": "Haemonculus model only. Add 3\" to the range of the bearer's Fear Incarnate ability, and each time a friendly Drukhari unit within 9\" of the bearer fails a Battle-shock test or is destroyed, roll one D6: on a 4+, you gain 1 Pain token.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -156551,7 +158161,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "^^**Archon**^^ models only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.",
+                        "$text": "Archon model only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }

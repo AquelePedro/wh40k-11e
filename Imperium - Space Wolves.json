@@ -234,7 +234,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Movement phase, select up to one friendly Space Wolves unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
+                "$text": "In your Movement phase, select up to one friendly ADEPTUS ASTARTES unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -487,6 +487,17 @@
                 ]
               }
             ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "ecaa-0b72-ae1a-fc3a",
+            "includeChildSelections": true
           }
         ]
       },
@@ -1188,12 +1199,12 @@
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, after this model's unit has shot, select one enemy unit, (excluding MONSTERS and VEHICLES) hit by one or more of those attacks made with this model's Living Lightning weapon. Until the start of your next turn, that enemy is stormwracked. While a unit is stormwracked, subtract 6\" from the Range characteristic of ranged weapons equipped by models in that unit (to a minimum of 12\")",
+                "$text": "In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n■ On a 1, this unit is battle-shocked.\n■ Select one visible enemy unit within 18\". That enemy unit is suppressed until the start of your next turn:\n  ■ While a unit is suppressed, that unit's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Tempest's Wrath (Psychic)",
+            "name": "Tempest's Wrath (psychic level 1)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -1678,6 +1689,17 @@
             "affects": "group.entries.recursive.profiles.Ranged Weapons",
             "comment": "leader-effect"
           }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "db5a-a46d-7df5-6080",
+            "includeChildSelections": true
+          }
         ]
       },
       {
@@ -2065,7 +2087,7 @@
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
-                        "$text": "2+",
+                        "$text": "3+",
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e"
                       },
@@ -2326,7 +2348,18 @@
         "import": true,
         "name": "Bjorn the Fell-Handed",
         "hidden": false,
-        "id": "c35a-6d78-2169-3d23"
+        "id": "c35a-6d78-2169-3d23",
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "53ef-c140-0656-0482",
+            "includeChildSelections": true
+          }
+        ]
       },
       {
         "costs": [
@@ -2794,6 +2827,17 @@
                 ]
               }
             ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "e45b-cb64-bebe-8b6f",
+            "includeChildSelections": true
           }
         ]
       },
@@ -3342,6 +3386,17 @@
               }
             ]
           }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "4d97-18c7-15bd-9074",
+            "includeChildSelections": true
+          }
         ]
       },
       {
@@ -3781,6 +3836,17 @@
                 ]
               }
             ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "11ab-da2d-2c91-fa83",
+            "includeChildSelections": true
           }
         ]
       },
@@ -9727,6 +9793,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "935f-15ef-5b83-4d0f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -10164,6 +10246,15 @@
             "scope": "self",
             "shared": true,
             "id": "6333-8f2b-354c-b3f5",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 6,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "935f-15ef-5b83-4d0f",
             "includeChildSelections": true
           }
         ],
@@ -11134,6 +11225,15 @@
             "shared": true,
             "id": "d985-2706-e4ce-a2e5",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 6,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "b71d-a853-9345-eb4f",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -11335,7 +11435,25 @@
         "import": true,
         "name": "Grey Hunters",
         "hidden": false,
-        "id": "60ce-47ea-50fa-53f2"
+        "id": "60ce-47ea-50fa-53f2",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 4,
+            "field": "b71d-a853-9345-eb4f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -13576,6 +13694,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "81f6-6b89-b752-c98a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -16279,6 +16413,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "53f3-b338-72c9-a49e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -17743,6 +17893,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "86d8-9d34-55a7-337c",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -18183,7 +18349,18 @@
         "import": true,
         "name": "Murderfang",
         "hidden": false,
-        "id": "6ef5-6700-d888-df3b"
+        "id": "6ef5-6700-d888-df3b",
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "5577-1071-1468-ecd5",
+            "includeChildSelections": true
+          }
+        ]
       },
       {
         "costs": [
@@ -18322,6 +18499,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c248-3f67-1863-52ed",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -19684,6 +19877,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "cb9b-1215-abe7-9ef9",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -19740,6 +19949,15 @@
             "scope": "self",
             "shared": true,
             "id": "7a21-f1be-a177-57f7",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "cb9b-1215-abe7-9ef9",
             "includeChildSelections": true
           }
         ],
@@ -29035,7 +29253,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Movement phase, at the start or end of this unit's move, select up to one friendly SPACE WOLVES VEHICLE model within 3\" of this model:\n■ That VEHICLE model heals D3 wounds.\n■ That VEHICLE model's attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase.\nYou cannot select the same VEHICLE model for this ability more than once per phase.",
+                "$text": "In your Movement phase, at the start or end of this unit's move, select up to one friendly Adeptus Astartes Vehicle model within 3\" of this model:\n■ That VEHICLE model heals D3 wounds.\n■ That VEHICLE model's attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase.\nYou cannot select the same VEHICLE model for this ability more than once per phase.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -29154,6 +29372,15 @@
             "scope": "self",
             "shared": true,
             "id": "dbe6-b832-f58a-eabe",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "7ac6-4b3e-ab98-f9bc",
             "includeChildSelections": true
           }
         ],
@@ -29729,6 +29956,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7ac6-4b3e-ab98-f9bc",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -32479,7 +32724,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this model, add 1 to Advance and Charge rolls made for that unit.",
+                "$text": "Friendly ADEPTUS ASTARTES units within 6\" of this unit:\n■ Have +1 to advance rolls.\n■ Have +1 to charge rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -33061,6 +33306,15 @@
             "shared": true,
             "id": "08dc-54e0-cf9c-c503",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "fb75-6d8f-e595-e95e",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -33302,6 +33556,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "fb75-6d8f-e595-e95e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -35188,6 +35458,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "55ed-42ec-30ca-ce1a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -36123,6 +36409,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e8b4-ee3b-931b-1b2a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -36351,6 +36653,12 @@
             "id": "f751-495e-5cb7-9596",
             "primary": false,
             "name": "Faction: Space Wolves"
+          },
+          {
+            "targetId": "0d26-2310-a256-ad5a",
+            "id": "d46a-70cb-e51c-702b",
+            "primary": false,
+            "name": "Beasts"
           }
         ],
         "constraints": [
@@ -36504,6 +36812,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "d80e-ca45-827e-2b04",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -36706,6 +37030,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "fe6c-80eb-51d4-e99a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -39219,7 +39559,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this unit is within 6\" of one or more friendly ^^**Adeptus Astartes Character**^^ models (excluding ^^**Wulfen**^^ models), if this unit is not Battle-shocked, Hunting Wolves models in this unit have an Objective Control characteristic of 1.",
+                "$text": "While this unit is within 6\" of a friendly Space Wolves Character model (excluding Wulfen), if this unit is not battle-shocked, Hunting Wolf models have +1 OC.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -40152,6 +40492,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "27ff-44c3-ca3a-2dd0",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -40325,7 +40681,7 @@
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ],
-                "name": "Haywire Mine",
+                "name": "Haywire Mine (Once per battle, per unit)",
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "hidden": false,

@@ -374,7 +374,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "NECRONS model only. While the bearer is on the battlefield or in Strategic Reserves, add 1 to the number of units from your army that you can select for the Hyperphasing rule.",
+                    "$text": "NECRONS model only. While the bearer is on the battlefield or in Strategic Reserves, add one to the number of units from your army that you can select for the Hyperphasing rule.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -509,7 +509,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "NECRONS model only. In the Fight phase, each time a model in the bearer's unit is destroyed, if that model had not fought this phase, roll one D6. On a 4+, do not remove the destroyed model from play; it can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                    "$text": "NECRONS model only. In the Fight phase, each time a model in the bearer's unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking models unit has finished making its attacks, and is then removed from play.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -1258,7 +1258,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "CRYPTEK model only. Each time your opponent gains a CP as a result of an ability, roll one D6: on a 2+, you also gain 1CP.",
+                    "$text": "CRYPTEK model only. Each time your opponent gains a CP as the result of an ability, roll one D6: on a 2+, you also gain 1CP.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -14126,6 +14126,17 @@
               }
             ]
           }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "e9a4-659c-7548-767d",
+            "includeChildSelections": true
+          }
         ]
       },
       {
@@ -14612,6 +14623,17 @@
                 ]
               }
             ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "8da8-5f8e-706e-07c9",
+            "includeChildSelections": true
           }
         ]
       },
@@ -15819,7 +15841,18 @@
         "import": true,
         "name": "Illuminor Szeras",
         "hidden": false,
-        "id": "d977-6a26-bc03-4722"
+        "id": "d977-6a26-bc03-4722",
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "4c86-5b95-4caf-faf8",
+            "includeChildSelections": true
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -16419,7 +16452,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you can select one other friendly NECRONS INFANTRY CHARACTER model on the battlefield (excluding SKORPEKH LORD or EPIC HERO models). The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is put\nin its place, with all of its wounds remaining (if the selected model was leading a unit, this model now attaches to that unit as its Leader).",
+                "$text": "At the start of your Command phase, if this model is on the battlefield, you can select one other friendly Necrons Infantry Character model on the battlefield (excluding Skorpekh Lord and Epic Hero models). The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is put in its place, with all of its wounds remaining (if the selected model was leading a unit, this model now attaches to that unit as its Leader).",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -16620,6 +16653,17 @@
                 ]
               }
             ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "7093-ec6b-6b03-2586",
+            "includeChildSelections": true
           }
         ]
       },
@@ -17067,6 +17111,15 @@
             "shared": true,
             "id": "5858-5fd9-b65f-39ee",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "03a8-f247-e85f-55c5",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -17288,6 +17341,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "03a8-f247-e85f-55c5",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -17859,6 +17930,15 @@
             "shared": true,
             "id": "67b1-bc0b-738b-cf00",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "7111-0bde-5191-c5f6",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -18145,6 +18225,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7111-0bde-5191-c5f6",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "associations": [
@@ -18769,6 +18865,15 @@
             "shared": true,
             "id": "8e8b-92d9-4ef3-f017",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "8e30-8d5b-be39-c115",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -19018,6 +19123,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "8e30-8d5b-be39-c115",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -19828,12 +19951,12 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle, while the bearer is leading a unit, at the end of any phase, it can resurrect that unit if it is on the battlefield. When you do, that unit’s Reanimation Protocols are activated, reanimating D6 wounds rather than D3 when doing so. You cannot resurrect more than one unit per turn.",
+                "$text": "At the end of any phase, you can use this ability. If you do, this unit resurrects:\n■ When a unit resurrects, that unit's Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Resurrection Orb",
+            "name": "Resurrection Orb (Once per battle, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -20101,7 +20224,7 @@
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ],
-                    "name": "Resurrection orb",
+                    "name": "Resurrection Orb (Once per battle, per unit)",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
@@ -20532,6 +20655,15 @@
             "shared": true,
             "id": "617c-959b-a9dd-708d",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "1bd4-e4ec-e831-d3f1",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -20745,7 +20877,25 @@
         "import": true,
         "name": "Catacomb Command Barge",
         "hidden": false,
-        "id": "e667-b37c-61c-4893"
+        "id": "e667-b37c-61c-4893",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1bd4-e4ec-e831-d3f1",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -22296,6 +22446,15 @@
             "shared": true,
             "id": "d7bf-31e4-c4aa-394d",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "a663-34f8-39ac-c3ba",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -22549,6 +22708,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a663-34f8-39ac-c3ba",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -22977,6 +23152,15 @@
             "shared": true,
             "id": "d02f-2324-baac-695e",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "ab79-ad86-55e0-6862",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -23229,6 +23413,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ab79-ad86-55e0-6862",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -23443,7 +23645,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, after this model's unit has shot, if it is not within Engagement Range of any enemy units, that unit can make a Normal move of up to 5\" as if it were your Movement phase. If it does, until the end of the turn, that unit is not eligible to declare a charge.",
+                "$text": "In your Shooting phase, after this model's unit has shot, if it is not within Engagement Range of any enemy units, that unit can make a Normal move of up to 5\". If it does, until the end of the turn, that unit is not eligible to declare a charge.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -23554,7 +23756,7 @@
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ],
-                    "name": "Aeonstave",
+                    "name": "Chronomancer's stave",
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
                     "hidden": false,
@@ -23617,7 +23819,7 @@
                         "join": ""
                       }
                     ],
-                    "name": "Aeonstave",
+                    "name": "Chronomancer's stave",
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
@@ -24387,6 +24589,15 @@
             "shared": true,
             "id": "7b29-8332-e015-d8f6",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "1a49-fe2d-9efe-7953",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -24636,6 +24847,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1a49-fe2d-9efe-7953",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -25243,6 +25472,22 @@
               }
             ],
             "scope": "unit"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "abe7-5961-c6a8-0cc3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -25291,6 +25536,15 @@
             "scope": "self",
             "shared": true,
             "id": "4109-a5cd-65e7-ebef",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 6,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "abe7-5961-c6a8-0cc3",
             "includeChildSelections": true
           }
         ],
@@ -25685,6 +25939,22 @@
             "type": "add",
             "value": "All models must be equipped identically",
             "field": "error"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "3edf-3dac-8c48-0dd3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -26121,7 +26391,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes an attack, re-roll a Wound roll of 1. If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Wound roll instead.",
+                "$text": "Each time a model in this unit makes an attack, re-roll a Wound roll of 1. If the target of that attack is within range of an objective marker, you can re-roll the Wound roll instead.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -26179,6 +26449,15 @@
             "scope": "self",
             "shared": true,
             "id": "45cd-488d-61dd-9831",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 6,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "3edf-3dac-8c48-0dd3",
             "includeChildSelections": true
           }
         ],
@@ -26769,6 +27048,15 @@
             "shared": true,
             "id": "07d4-622c-8710-522d",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "95a3-d6ab-a0f6-65fb",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -26970,7 +27258,25 @@
         "import": true,
         "name": "Canoptek Reanimator",
         "hidden": false,
-        "id": "7c45-2aab-7526-febe"
+        "id": "7c45-2aab-7526-febe",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "95a3-d6ab-a0f6-65fb",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -27415,6 +27721,15 @@
             "shared": true,
             "id": "4bea-dad8-ec76-0c38",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "98ed-479b-3779-c1eb",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -27630,7 +27945,25 @@
         "import": true,
         "name": "Hexmark Destroyer",
         "hidden": false,
-        "id": "d504-e79e-f4d9-90aa"
+        "id": "d504-e79e-f4d9-90aa",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "98ed-479b-3779-c1eb",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -27726,6 +28059,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "3793-f1bc-7b83-c2f0",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -28220,6 +28569,15 @@
             "shared": true,
             "id": "5feb-f797-bdbe-12d5",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "3793-f1bc-7b83-c2f0",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -28503,6 +28861,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "45c3-bcb7-6d62-cb29",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -28881,6 +29255,15 @@
             "shared": true,
             "id": "be66-02e5-33f7-0198",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "45c3-bcb7-6d62-cb29",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -29194,6 +29577,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0ff7-0c18-7f68-5e65",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -29449,6 +29848,15 @@
             "scope": "self",
             "shared": true,
             "id": "1e22-f070-0f04-0e34",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "0ff7-0c18-7f68-5e65",
             "includeChildSelections": true
           }
         ],
@@ -30028,6 +30436,15 @@
             "shared": true,
             "id": "cec2-e287-7624-9b7a",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "6f56-7ac7-6645-d4bf",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -30229,7 +30646,25 @@
         "import": true,
         "name": "Cryptothralls",
         "hidden": false,
-        "id": "ef7a-c413-c779-2d18"
+        "id": "ef7a-c413-c779-2d18",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "6f56-7ac7-6645-d4bf",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -30619,6 +31054,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "46b7-aa89-418e-1669",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -30667,6 +31118,15 @@
             "scope": "self",
             "shared": true,
             "id": "714f-ac2c-e359-a228",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "46b7-aa89-418e-1669",
             "includeChildSelections": true
           }
         ],
@@ -31065,7 +31525,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, each time this model is selected to shoot, after resolving its attacks, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, that unit cannot have the Benefit of Cover.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that unit cannot have the Benefit of Cover.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -31566,6 +32026,15 @@
             "shared": true,
             "id": "6fa0-a43f-a7a5-e006",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "3b59-7d24-703b-e481",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -31809,6 +32278,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "3b59-7d24-703b-e481",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -31941,7 +32426,7 @@
           {
             "characteristics": [
               {
-                "$text": "If your army includes this model, after both players have deployed their armies, select up to three NECRONS units from your army and redeploy them. When doing so, any of those units can be placed into Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
+                "$text": "If your army includes this model, after both players have deployed their armies, select up to three NECRONS units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -32354,6 +32839,17 @@
             "type": "selectionEntryGroup",
             "targetId": "paaa-8856-a358-91fb",
             "sortIndex": 4
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "dc65-c36f-2886-3c25",
+            "includeChildSelections": true
           }
         ]
       },
@@ -32913,6 +33409,17 @@
             "type": "selectionEntryGroup",
             "targetId": "paaa-8856-a358-91fb",
             "sortIndex": 4
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "d3d0-0810-e1c6-b955",
+            "includeChildSelections": true
           }
         ]
       },
@@ -33631,6 +34138,17 @@
             "targetId": "paaa-8856-a358-91fb",
             "sortIndex": 4
           }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "fc34-d69c-eb98-0551",
+            "includeChildSelections": true
+          }
         ]
       },
       {
@@ -34242,6 +34760,15 @@
             "shared": true,
             "id": "997e-78c6-dcd8-a817",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "32f5-c8e1-e17a-2c9e",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -34469,6 +34996,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "32f5-c8e1-e17a-2c9e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -34641,7 +35184,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "While a friendly NECRONS VEHICLE unit is within 6\" of the bearer, that unit has the Feel No Pain 6+ ability.",
+                            "$text": "While a friendly NECRONS VEHICLE unit is within 6\" of the bearer, models in that unit have the Feel No Pain 6+ ability.",
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
@@ -34981,6 +35524,15 @@
             "shared": true,
             "id": "85fc-8c6f-2737-898e",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "5dcf-0f42-78e6-a989",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -35240,6 +35792,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "5dcf-0f42-78e6-a989",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -35521,6 +36089,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "38e9-3adb-cd11-99a8",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -35569,6 +36153,15 @@
             "scope": "self",
             "shared": true,
             "id": "9654-6773-6d84-0977",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "38e9-3adb-cd11-99a8",
             "includeChildSelections": true
           }
         ],
@@ -35908,6 +36501,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7e59-1087-ac0e-e8f3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -36183,6 +36792,15 @@
             "scope": "self",
             "shared": true,
             "id": "b026-3bb7-43e9-7e71",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "7e59-1087-ac0e-e8f3",
             "includeChildSelections": true
           }
         ],
@@ -36635,6 +37253,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ca5f-2382-8856-9d31",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -37321,6 +37955,15 @@
             "shared": true,
             "id": "5cd3-1934-b4c4-7c3a",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "ca5f-2382-8856-9d31",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -37644,6 +38287,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f56a-3ac2-ae56-3b12",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -38070,6 +38729,15 @@
             "scope": "self",
             "shared": true,
             "id": "544a-7095-2e9f-5291",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "f56a-3ac2-ae56-3b12",
             "includeChildSelections": true
           }
         ],
@@ -38713,6 +39381,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "b214-d730-9ccf-52b4",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -38761,6 +39445,15 @@
             "scope": "self",
             "shared": true,
             "id": "11ff-2beb-a129-dca3",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "b214-d730-9ccf-52b4",
             "includeChildSelections": true
           }
         ],
@@ -39829,6 +40522,15 @@
             "shared": true,
             "id": "173c-0203-2fdd-ae58",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "7a29-b18c-ce16-4f8d",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -40030,7 +40732,25 @@
         "import": true,
         "name": "Annihilation Barge",
         "hidden": false,
-        "id": "1ff-6384-ef1a-8297"
+        "id": "1ff-6384-ef1a-8297",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7a29-b18c-ce16-4f8d",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -40470,6 +41190,15 @@
             "shared": true,
             "id": "ae8e-38ad-063e-74b0",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "7500-0a8f-343b-5015",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -40713,6 +41442,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7500-0a8f-343b-5015",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -40939,6 +41684,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9797-f6fb-bcf0-13b2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -40989,7 +41750,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes a ranged attack that targets the closest eligible enemy unit, re-roll a Hit roll of 1. If the target of that attack is within range of an objective marker your opponent controls, you can re-roll the Hit roll instead.",
+                "$text": "Each time a model in this unit makes a ranged attack that targets the closest eligible target, re-roll a Hit roll of 1. If the target of that attack is within range of an objective marker your opponent controls, you can re-roll the Hit roll instead.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -41284,6 +42045,15 @@
             "scope": "self",
             "shared": true,
             "id": "bdf0-7b37-9722-9962",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "9797-f6fb-bcf0-13b2",
             "includeChildSelections": true
           }
         ],
@@ -42081,6 +42851,15 @@
             "shared": true,
             "id": "cfc8-0833-474a-7b3f",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "c7c0-a4a9-a10b-26c2",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -42384,6 +43163,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c7c0-a4a9-a10b-26c2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -42902,6 +43697,15 @@
             "shared": true,
             "id": "8aca-90cc-506d-72a6",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "0312-bdb4-77f8-c2a8",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -43103,7 +43907,25 @@
         "import": true,
         "name": "Canoptek Doomstalker",
         "hidden": false,
-        "id": "ff8f-2e43-8af1-3470"
+        "id": "ff8f-2e43-8af1-3470",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0312-bdb4-77f8-c2a8",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "entryLinks": [
@@ -43473,6 +44295,15 @@
             "shared": true,
             "id": "4b20-f310-c131-5733",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 6,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "8d44-adfc-5c72-a017",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -43674,7 +44505,25 @@
         "import": true,
         "name": "Ghost Ark",
         "hidden": false,
-        "id": "9928-da6-4e86-ec9f"
+        "id": "9928-da6-4e86-ec9f",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 4,
+            "field": "8d44-adfc-5c72-a017",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -44087,6 +44936,15 @@
             "shared": true,
             "id": "96f5-85d9-cfae-bdad",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "0ee5-be71-d2ae-fd67",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -44288,7 +45146,25 @@
         "import": true,
         "name": "Night Scythe",
         "hidden": false,
-        "id": "2a86-2d6-6446-7f1"
+        "id": "2a86-2d6-6446-7f1",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0ee5-be71-d2ae-fd67",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -44736,6 +45612,15 @@
             "shared": true,
             "id": "1655-a4b3-49fb-5ef1",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "0a5d-6a09-7ac6-49a0",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -44937,7 +45822,25 @@
         "import": true,
         "name": "Doom Scythe",
         "hidden": false,
-        "id": "52fb-edb1-c747-415a"
+        "id": "52fb-edb1-c747-415a",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0a5d-6a09-7ac6-49a0",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -45428,6 +46331,15 @@
             "shared": true,
             "id": "e4de-cc5f-34d8-13a5",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "4818-0eff-ecf6-a85f",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -45687,6 +46599,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "The Phaeron's Armoury"
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4818-0eff-ecf6-a85f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -46237,7 +47165,7 @@
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ],
-                    "name": "Tesla sphere",
+                    "name": "Tesla spheres",
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
@@ -46266,7 +47194,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Tesla sphere",
+                "name": "Tesla spheres",
                 "hidden": false,
                 "id": "68e9-a3fc-4ef2-b655"
               }
@@ -46323,6 +47251,15 @@
             "scope": "self",
             "shared": true,
             "id": "4096-56e7-eb56-3d31",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "e694-4cb8-34e6-fb59",
             "includeChildSelections": true
           }
         ],
@@ -46583,6 +47520,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "The Phaeron's Armoury"
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e694-4cb8-34e6-fb59",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -47268,6 +48221,15 @@
             "shared": true,
             "id": "a948-a0e9-69e5-f200",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "b396-120e-91c6-c7d3",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -47529,6 +48491,22 @@
                 "childName": "The Phaeron's Armoury"
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "b396-120e-91c6-c7d3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -47661,7 +48639,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly ^^**Necrons^^** (excluding ^^**Monster^^** units) unit is within 6\" of this unit’s Szarekh model, you can re-roll Charge rolls made for that unit and each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack.",
+                "$text": "While a friendly NECRONS unit (excluding Monster units) is within 6\" of this unit's Szarekh model, you can re-roll Charge rolls made for that unit and each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack.",
                 "name": "Effect",
                 "typeId": "a55f-e008-7f78-1890"
               }
@@ -47677,7 +48655,7 @@
               {
                 "name": "Effect",
                 "typeId": "a55f-e008-7f78-1890",
-                "$text": "While a friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit."
+                "$text": "While a friendly NECRONS unit (excluding Monster units) is within 6\" of this unit's Szarekh model, add 2\" to the Move characteristic of models in that unit."
               }
             ],
             "name": "Relentless March (Aura)",
@@ -48363,7 +49341,18 @@
         "import": true,
         "name": "The Silent King",
         "hidden": false,
-        "id": "7422-7fbf-8694-364c"
+        "id": "7422-7fbf-8694-364c",
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "8fe9-7ff6-304d-6bd5",
+            "includeChildSelections": true
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -48676,6 +49665,33 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "8a9b-ad51-2b2b-8816",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "8a9b-ad51-2b2b-8816",
+            "includeChildSelections": true
           }
         ]
       },
@@ -52163,6 +53179,15 @@
             "shared": true,
             "id": "db25-664d-a919-144f",
             "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "5b5e-1446-67d9-ec99",
+            "includeChildSelections": true
           }
         ],
         "modifierGroups": [
@@ -52412,6 +53437,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "5b5e-1446-67d9-ec99",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -54954,7 +55995,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "Once per battle round, when a friendly ^^**Necrons^^** unit within 3\" of the bearer activates its Reanimation Protocols, the bearer can use this ability. If it does, that unit reanimates 1 additional wound.",
+                            "$text": "Once per battle round, when a friendly NECRONS unit within 3\" of this model's Reanimation Protocols activate, it can use this ability. If it does, that unit reanimates 1 additional wound.",
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
@@ -55190,7 +56231,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "At the start of the Fight phase, select one friendly ^^**Canoptek^^** unit within 3\" of the bearer’s unit. Until the end of the phase, improve the Weapon Skill characteristic of weapons equipped by models in that unit by 1.",
+                            "$text": "At the start of the Fight phase, select one friendly CANOPTEK unit within 3\" of this unit. Until the end of the phase, improve the Weapon Skill characteristic of models in that unit by 1.",
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
@@ -57703,7 +58744,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model destroys an enemy unit, select one other friendly DESTROYER CULT unit within 9\" of it. Until the end of the phase, each time a model in that unit makes an attack, re-roll a Wound roll of 1.",
+                "$text": "Each time this model destroys an enemy unit, select one other friendly Destroyer Cult unit within 9\" of this model. Until the end of the phase, each time a model in that unit makes an attack, re-roll a Wound roll of 1.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -58120,7 +59161,18 @@
         "import": true,
         "name": "Nekrosor Ammentar",
         "hidden": false,
-        "id": "1d4b-a179-ae99-3283"
+        "id": "1d4b-a179-ae99-3283",
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "5964-70f0-7e16-8870",
+            "includeChildSelections": true
+          }
+        ]
       },
       {
         "costs": [
@@ -60774,7 +61826,7 @@
         "id": "a511-d9ca-17d0-42c5"
       },
       {
-        "description": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the Charge roll as well.\n\nEach time a ^^**DESTROYER CULT**^^ unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.\n\nFriendly ^^**NEKROSOR AMMENTAR**^^ models have Strategic Commander.",
+        "description": "■ Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the Charge roll as well.\n■ Friendly NEKROSOR AMMENTAR models have Strategic Commander.\n■ Each time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.",
         "name": "Annihilation Protocol",
         "id": "cb2f-c68b-f66e-93ae",
         "hidden": false
@@ -60792,7 +61844,7 @@
         "hidden": false
       },
       {
-        "description": "Certain areas of the battlefield are considered to be within your army's Power Matrix, as follows:\n- Your deployment zone is always within your army's Power Matrix.\n- At the start of any phase, if you control at least half of the objective markers within No Man's Land, until the end of that phase, No Man's Land is within your army's Power Matrix.\n- At the start of any phase, if you control at least half of the objective markers within your opponent's deployment zone, until the end of that phase, your opponent's deployment zone is within your army's Power Matrix.\nEach time a model in a CRYPTEK or CANOPTEK unit from your army makes an attack, re-roll a Hit roll of 1. If such a unit is wholly within your Power Matrix, you can re-roll the Hit roll instead.",
+        "description": "Certain areas of the battlefield are considered to be within your army's Power Matrix, as follows:\n■ Your deployment zone is always within your army's Power Matrix.\n■ At the start of any phase, if you control at least half of the objective markers within No Man's Land, until the end of that phase, No Man's Land is within your army's Power Matrix.\n■ At the start of any phase, if you control at least half of the objective markers within your opponent's deployment zone, until the end of that phase, your opponent's deployment zone is within your army's Power Matrix.\nEach time a model in a CRYPTEK or CANOPTEK unit from your army makes an attack, re-roll a Hit roll of 1. If such a unit is wholly within your army's Power Matrix, you can re-roll the Hit roll instead.",
         "name": "Power Matrix",
         "id": "5aff-abb1-f06d-23a5",
         "hidden": false

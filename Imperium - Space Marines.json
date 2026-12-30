@@ -11339,7 +11339,7 @@
                                 "typeId": "893f-9000-ccf7-648e"
                               }
                             ],
-                            "name": "Relic Fist",
+                            "name": "Relic Power Fist",
                             "hidden": false,
                             "typeId": "8a40-4aaa-c780-9046",
                             "typeName": "Melee Weapons",
@@ -11382,7 +11382,7 @@
                           }
                         ],
                         "id": "4f19-4c2c-ec70-e4f0",
-                        "name": "Relic Fist",
+                        "name": "Relic Power Fist",
                         "hidden": false,
                         "collective": false,
                         "import": true,
@@ -11474,10 +11474,18 @@
                       }
                     ],
                     "import": true,
-                    "name": "Power fist",
+                    "name": "Boltstorm Gauntlet (melee)",
                     "type": "selectionEntry",
                     "id": "6c32-fa6a-498-8042",
-                    "targetId": "99de-5985-8cb8-f571"
+                    "targetId": "99de-5985-8cb8-f571",
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": "Boltstorm Gauntlet",
+                        "field": "name",
+                        "affects": "profiles.Melee Weapons"
+                      }
+                    ]
                   }
                 ],
                 "id": "dc86-5f80-455a-b73c",
@@ -11810,6 +11818,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4d1e-c4eb-ea14-89a0",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -13011,6 +13037,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "af45-98a8-8453-539",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -13466,6 +13510,22 @@
             "type": "add",
             "value": "e21f-8e64-c5d-7df0",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "af45-98a8-8453-539",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -15032,6 +15092,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "af45-98a8-8453-539",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -16392,6 +16470,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "6cdb-3d8f-d424-ec3e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -17826,6 +17920,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "af45-98a8-8453-539",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -18634,6 +18744,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "af45-98a8-8453-539",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -19716,6 +19842,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "af45-98a8-8453-539",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -20732,6 +20874,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9964-e687-bb18-cea1",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -21685,6 +21843,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "af45-98a8-8453-539",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -26229,6 +26403,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f1cd-9f82-73cf-acc3",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -28112,6 +28302,22 @@
             "type": "add",
             "value": "e21f-8e64-c5d-7df0",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7f89-ad09-d08c-e9a2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -28578,6 +28784,22 @@
             "type": "add",
             "value": "e21f-8e64-c5d-7df0",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1440-b1db-a707-84e2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -31061,6 +31283,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "44d1-8ed9-1c5-7692",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -32137,6 +32375,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "dd0b-5f48-e5fc-34fe",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -33026,6 +33280,22 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "89b5-b715-a184-15e4",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -34214,6 +34484,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ab53-6a20-4be3-81e4",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -35433,6 +35719,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e219-9a7f-dfee-2d08",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -39675,14 +39977,14 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Rapid Fire 3, Twin-linked",
+                "$text": "Rapid Fire 6, Ignores Cover",
                 "name": "Keywords",
                 "id": "e129-d198-f00f-fead",
                 "hidden": false,
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "Twin Ironhail Heavy Stubber",
+            "name": "Ironhail Heavy Stubber Array",
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
@@ -39707,7 +40009,7 @@
         ],
         "type": "upgrade",
         "import": true,
-        "name": "Twin Ironhail Heavy Stubber",
+        "name": "Ironhail Heavy Stubber Array",
         "hidden": false,
         "id": "1e6c-bd54-f166-edbc"
       },
@@ -39835,6 +40137,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "1031-8377-d8d1-2045"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "ff47-6027-144f-80a7"
           }
         ],
         "constraints": [
@@ -39902,13 +40218,6 @@
             "type": "rule",
             "id": "bc34-de8a-f798-16b5",
             "targetId": "b68a-5ded-65ac-98c"
-          },
-          {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "aa87-ceda-f59a-891a",
-            "targetId": "ee64-aaaf-75df-8da9"
           },
           {
             "name": "Combat Doctrines",
@@ -40556,6 +40865,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c105-f7af-4d06-65b0",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -42978,13 +43303,6 @@
             "targetId": "b68a-5ded-65ac-98c"
           },
           {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "c106-2d9d-db39-b42b",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
-          {
             "name": "Combat Doctrines",
             "hidden": false,
             "type": "rule",
@@ -43050,6 +43368,20 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "fb8b-9d5e-93cb-e1d5"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "d03f-dbec-c833-94db"
           }
         ],
         "selectionEntryGroups": [
@@ -43613,6 +43945,22 @@
             "type": "add",
             "value": "e21f-8e64-c5d-7df0",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "457b-4c72-19b5-3e0c",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -44262,6 +44610,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "167c-25a9-9fed-9d96"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "c981-50e3-3096-83f3"
           }
         ],
         "entryLinks": [
@@ -44284,13 +44646,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "7a9e-7486-35b6-3d6e",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
           {
             "modifiers": [
               {
@@ -44410,6 +44765,22 @@
             "type": "add",
             "value": "e21f-8e64-c5d-7df0",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9432-b063-a3f3-2dc9",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -45012,13 +45383,6 @@
             "targetId": "b68a-5ded-65ac-98c"
           },
           {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "c597-f117-dcff-91c6",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
-          {
             "name": "Combat Doctrines",
             "hidden": false,
             "type": "rule",
@@ -45121,6 +45485,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "dbd0-636-26e-2482"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "d601-95a1-58a3-6c28"
           }
         ],
         "costs": [
@@ -45671,6 +46049,22 @@
             "type": "add",
             "value": "e21f-8e64-c5d-7df0",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "cec5-2793-a763-e647",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -48717,12 +49111,6 @@
             "name": "Mounted"
           },
           {
-            "targetId": "5a61-81ac-eb7c-a87e",
-            "id": "70cf-4df-f859-f5ae",
-            "primary": false,
-            "name": "Grenades"
-          },
-          {
             "targetId": "aff3-d6a3-2a95-9dc",
             "id": "9513-b492-155d-9b34",
             "primary": false,
@@ -48969,6 +49357,22 @@
             "type": "add",
             "value": "e9c7-1590-1bda-bf7f",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "02de-49b9-7ae8-fed9",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -49332,7 +49736,7 @@
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
-                "$text": "2+",
+                "$text": "3+",
                 "name": "BS",
                 "typeId": "94d-8a98-cf90-183e"
               },
@@ -50109,6 +50513,22 @@
                 "field": "selections",
                 "scope": "self",
                 "childId": "25c2-104f-fa0c-809e",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c378-0802-7a7d-6dde",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
                 "shared": true,
                 "includeChildSelections": true
               }
@@ -55299,6 +55719,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e202-eeaa-c319-3281",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -55835,6 +56271,28 @@
             "type": "add",
             "value": "e9c7-1590-1bda-bf7f",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e202-eeaa-c319-3281",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": "Blast 2, Ignores Cover",
+            "field": "7f1b-8591-2fcf-d01c",
+            "affects": "self.entries.recursive.15ae-8329-d655-e70d.profiles.Ranged Weapons"
           }
         ],
         "modifierGroups": [
@@ -56068,7 +56526,7 @@
                 "constraints": [
                   {
                     "type": "min",
-                    "value": 2,
+                    "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -56076,7 +56534,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 2,
+                    "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -56094,11 +56552,11 @@
                   }
                 ],
                 "import": true,
-                "name": "Fragstorm grenade launcher",
+                "name": "Fragstorm Grenade Launchers",
                 "hidden": false,
                 "id": "38b5-bf29-faeb-f721",
                 "type": "selectionEntry",
-                "targetId": "2557-ebbd-6ea5-3785"
+                "targetId": "15ae-8329-d655-e70d"
               },
               {
                 "constraints": [
@@ -56527,6 +56985,22 @@
             "type": "add",
             "value": "e9c7-1590-1bda-bf7f",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e202-eeaa-c319-3281",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -57352,6 +57826,22 @@
             "type": "add",
             "value": "e9c7-1590-1bda-bf7f",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "e202-eeaa-c319-3281",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -60401,6 +60891,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "d94d-934e-3587-8496",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -61660,6 +62166,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f064-9bb2-998-80d1",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -62360,6 +62882,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f064-9bb2-998-80d1",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -64969,6 +65507,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9387-732e-4d91-2749",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -66701,6 +67255,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7fef-668a-8275-63d5",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -70623,6 +71193,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "c2d1-dc00-b74b-1b33"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "dd57-3027-e3e4-4fac"
           }
         ],
         "entryLinks": [
@@ -70661,13 +71245,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "68cf-389f-be21-37e",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
           {
             "modifiers": [
               {
@@ -71005,6 +71582,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4144-d2c1-e753-353",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -71360,13 +71953,6 @@
         ],
         "infoLinks": [
           {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "10e9-8293-c3df-a107",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
-          {
             "modifiers": [
               {
                 "type": "append",
@@ -71491,6 +72077,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "205d-6d3a-d342-6a93"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "9022-7e05-7331-8026"
           }
         ],
         "modifiers": [
@@ -71567,6 +72167,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "65e4-b4e7-3940-bcfe",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -72112,6 +72728,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "2d13-1be1-8b82-f6bf"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 4, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 4",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "16ee-0e50-a6c4-88cb"
           }
         ],
         "entryLinks": [
@@ -72150,13 +72780,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Damaged: 1-4 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "545b-ecf1-18a2-fe5",
-            "targetId": "ee64-aaaf-75df-8da9"
-          },
           {
             "modifiers": [
               {
@@ -72290,6 +72913,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "65e4-b4e7-3940-bcfe",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -73631,6 +74270,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "b321-0a6b-33c0-ad72"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 6, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "939d-e9b5-624a-5528"
           }
         ],
         "entryLinks": [
@@ -73682,13 +74335,6 @@
             "type": "rule",
             "id": "df21-20fd-dd4-9afe",
             "targetId": "b68a-5ded-65ac-98c"
-          },
-          {
-            "name": "Damaged: 1-6 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "92e4-6764-7832-c85a",
-            "targetId": "9b86-25e5-bc99-0c44"
           },
           {
             "name": "Combat Doctrines",
@@ -73835,6 +74481,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9293-18d8-c93f-3bac",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -74363,13 +75025,6 @@
             "targetId": "b68a-5ded-65ac-98c"
           },
           {
-            "name": "Damaged: 1-6 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "492a-2eca-630-24ac",
-            "targetId": "9b86-25e5-bc99-0c44"
-          },
-          {
             "name": "Combat Doctrines",
             "hidden": false,
             "type": "rule",
@@ -74463,6 +75118,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "4bbe-7169-cc11-ab76"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 6, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "46d7-5dc0-8098-6ce5"
           }
         ],
         "entryLinks": [
@@ -74666,6 +75335,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c865-28b2-ed07-7341",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -75308,6 +75993,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "1bc3-4ffd-c44a-4274"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 6, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "2bf5-63f4-1087-0cf2"
           }
         ],
         "entryLinks": [
@@ -75359,13 +76058,6 @@
             "type": "rule",
             "id": "d9ba-49a-522e-22b6",
             "targetId": "b68a-5ded-65ac-98c"
-          },
-          {
-            "name": "Damaged: 1-6 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "4d73-3226-746e-a1aa",
-            "targetId": "9b86-25e5-bc99-0c44"
           },
           {
             "name": "Combat Doctrines",
@@ -75470,6 +76162,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c865-28b2-ed07-7341",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -76160,6 +76868,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "5181-d2a1-2552-14e3"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 6, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "a60f-0ea1-bbfe-8063"
           }
         ],
         "constraints": [
@@ -76200,13 +76922,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Damaged: 1-6 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "1520-1dda-2abe-87e6",
-            "targetId": "9b86-25e5-bc99-0c44"
-          },
           {
             "modifiers": [
               {
@@ -76625,6 +77340,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4144-d2c1-e753-353",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -77013,13 +77744,6 @@
         ],
         "infoLinks": [
           {
-            "name": "Damaged: 1-6 Wounds Remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "cf74-f3ce-e18c-b83d",
-            "targetId": "9b86-25e5-bc99-0c44"
-          },
-          {
             "modifiers": [
               {
                 "type": "append",
@@ -77113,6 +77837,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "7908-889b-da96-715d"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 6, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "3873-c366-0fbd-7d16"
           }
         ],
         "selectionEntryGroups": [
@@ -77604,6 +78342,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4144-d2c1-e753-353",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -78442,6 +79196,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "4144-d2c1-e753-353",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -79771,6 +80541,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "fc1a-8996-63b0-7d5e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -80242,6 +81028,12 @@
             "id": "f5eb-7872-662c-00cd",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "targetId": "6e7-40c-58d9-e402",
+            "id": "5f2a-0f39-7b11-7d96",
+            "primary": false,
+            "name": "Faction: Adeptus Astartes"
           }
         ],
         "constraints": [
@@ -80531,6 +81323,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 4,
+            "field": "98d5-5452-8e99-1010",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -84773,6 +85581,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Ranged Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "af45-98a8-8453-539",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -86398,6 +87222,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c8b4-d1c3-2ecb-e24b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -87733,12 +88573,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "0",
+                        "$text": "-1",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -87748,7 +88588,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "-",
+                        "$text": "Assault, Rapid Fire 1",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -88029,6 +88869,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "644d-e6d4-23e7-2172",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -88282,6 +89138,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "93b9-c42d-e7f2-b2e6"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model has the psychic abilities listed in the Psychic Abilities section."
+              }
+            ],
+            "name": "Librarian (psyker level 1)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "e2a6-067d-02df-0aa0"
           }
         ],
         "modifiers": [
@@ -88299,6 +89169,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "93a5-5bb7-5004-6617",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -89502,6 +90388,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "a7ae-6684-673b-42a9",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -90148,24 +91050,6 @@
                         "import": true,
                         "name": "Weapon Upgrades",
                         "hidden": false,
-                        "id": "f8f1-3b7b-defc-a28f",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Combi-weapon",
-                    "hidden": false,
-                    "id": "403e-f2d7-3255-3e37",
-                    "type": "selectionEntry",
-                    "targetId": "2c13-8cdd-f66b-bcae"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
                         "id": "13ab-ec88-c3cf-f5b3",
                         "type": "selectionEntryGroup",
                         "targetId": "8cf2-a48c-58d2-cb4e"
@@ -90409,6 +91293,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "b83b-845d-b905-90bd",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -91541,7 +92441,7 @@
             "targetId": "b4dd-3e1f-41cb-218f"
           },
           {
-            "name": "Spiritual Leader",
+            "name": "Spiritual Leader (Once per battle round, per unit)",
             "hidden": false,
             "type": "profile",
             "id": "a2a5-33f3-5ad2-9aff",
@@ -92164,6 +93064,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "fd1f-ab0d-a987-36aa",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -92726,6 +93642,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f898-5c97-1c7a-ef5b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -93331,6 +94263,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "98d1-d062-fc95-60eb",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -94352,6 +95300,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c6a1-484c-e949-160f",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -95071,6 +96035,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "6d0d-a4ca-5514-13d2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -96635,7 +97617,25 @@
         "import": true,
         "name": "Lieutenant with Combi-weapon",
         "hidden": false,
-        "id": "109f-f71d-56-d9eb"
+        "id": "109f-f71d-56-d9eb",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9472-70ac-149c-9570",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -97341,12 +98341,6 @@
             "name": "Character"
           },
           {
-            "targetId": "5a61-81ac-eb7c-a87e",
-            "id": "4ab6-ca41-2f2-9370",
-            "primary": false,
-            "name": "Grenades"
-          },
-          {
             "targetId": "aff3-d6a3-2a95-9dc",
             "id": "ed74-ed7a-add7-7524",
             "primary": false,
@@ -97573,6 +98567,22 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "12ca-39ea-222b-ebdc",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -98416,6 +99426,22 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "90f4-c9af-9a6-128e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -99526,6 +100552,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "3605-d8c7-cddd-27b0",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -99790,6 +100834,22 @@
             "type": "add",
             "value": "e21f-8e64-c5d-7df0",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "b625-238b-ba1d-3bbd",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -100517,6 +101577,22 @@
             "type": "add",
             "value": "e21f-8e64-c5d-7df0",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f91a-348e-3778-bf6b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -103423,6 +104499,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f868-d6b6-b311-4d0d",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -103609,7 +104703,7 @@
         ],
         "infoLinks": [
           {
-            "name": "Finest Hour",
+            "name": "Finest Hour (Once per battle, per unit)",
             "type": "profile",
             "id": "891a-e8c7-6549-4399",
             "targetId": "fdf1-64a5-906c-3474"
@@ -104532,6 +105626,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "9ba1-ce7e-5491-a80b",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ]
       },
@@ -104743,13 +105853,6 @@
             "targetId": "b68a-5ded-65ac-98c"
           },
           {
-            "name": "Damaged: 1-8 wounds remaining",
-            "hidden": false,
-            "type": "profile",
-            "id": "241f-f84f-4d2f-95a7",
-            "targetId": "4362-2036-1522-de2e"
-          },
-          {
             "name": "Combat Doctrines",
             "hidden": false,
             "type": "rule",
@@ -104829,6 +105932,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "9622-e60b-c2fe-dd8f"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model's remaining wounds are equal to or less than 8, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls."
+              }
+            ],
+            "name": "Damaged 8",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "5159-b9b5-de7c-7037"
           }
         ],
         "selectionEntryGroups": [
@@ -105638,6 +106755,22 @@
             "type": "add",
             "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "6709-1c03-69f7-963a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "type": "model",
@@ -105752,12 +106885,12 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-10 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model's remaining wounds are equal to or less than 10, it is damaged. While a model is damaged, that model's attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Damaged: 1-10 wounds remaining",
+            "name": "Damaged 10",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -106292,6 +107425,22 @@
             "type": "add",
             "value": "e9c7-1590-1bda-bf7f",
             "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "708d-71d3-32f0-d852",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -125774,6 +126923,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "651b-e57e-3bbc-1ca2",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -126183,6 +127348,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1852-2e76-ee7b-15aa",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -137856,6 +139037,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "2b2b-5da8-e644-010e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -138249,6 +139446,37 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "16eb-aeb2-92b1-ff25",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "e9c7-1590-1bda-bf7f",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "470a-6daa-9014-12df",
+                "shared": true
               }
             ]
           }
@@ -143014,6 +144242,22 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7f71-0c4d-6754-e4f5",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "constraints": [
@@ -143091,6 +144335,20 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This unit cannot be given an enhancement, unless otherwise stated."
+              }
+            ],
+            "name": "Aid Unlooked For",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "b306-1ac8-9bac-c1a8"
           }
         ],
         "infoLinks": [
@@ -146298,7 +147556,7 @@
             ],
             "rules": [
               {
-                "description": "Attacks made by friendly Blood Claws/Thunderwolf Cavalry/Wulfen units have [Lethal Hits: Character/Monster/Vehicle].",
+                "description": "Attacks made by friendly Blood Claws/Thunderwolf Cavalry/Wulfen units have [Lethal Hits: Character/Monster/Vehicle].\nRestrictions: Your army can include Space Wolves units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.",
                 "name": "Legendary Slayers",
                 "id": "9b1b-c1c9-2f94-c66f",
                 "hidden": false
@@ -146757,7 +148015,7 @@
             ],
             "rules": [
               {
-                "description": "If your army includes a Marneus Calgar unit, you can select the assault doctrine/devastator doctrine/tactical doctrine each one additional time per battle.",
+                "description": "If your army includes a Marneus Calgar unit, you can select the assault doctrine/devastator doctrine/tactical doctrine each one additional time per battle.\nRestrictions: Your army can include Ultramarines units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.",
                 "name": "Mastered Doctrines",
                 "id": "b260-a005-ff0e-1fbc",
                 "hidden": false
@@ -146823,7 +148081,7 @@
             ],
             "rules": [
               {
-                "description": "At the start of your Command phase, you can select one of the Hunting Packs listed below. Until the start of your next Command phase, that Hunting Pack is active and its effects apply to all |^^**Adeptus Astartes**^^ units from your army. You can only select each Hunting Pack once per battle.\n\n- Encircling Jaws: This unit can re-roll Advance rolls and Charge rolls.\n\n- Hunter’s Eye: Each time a model in this unit makes a ranged attack, add 1 to the Hit roll.\n\n- Ferocious Strike: Each time this unit is selected to fight, select either the [LETHAL HITS] or [SUSTAINED HITS 1] ability. Until the end of the phase, weapons equipped by models in this unit have the selected ability.\n\n\n**Howling Onslaught**\n\nOnce per battle, when selecting a Hunting Pack for the Master of Wolves Detachment rule (see above), if a ^^**Logan Grimnar**^^ model from your army is on the battlefield, you can select a Hunting Pack you have already selected this battle\n\n**Restrictions:** Your army can include Space Wolves units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
+                "description": "Friendly ADEPTUS ASTARTES units (excluding MONSTER/VEHICLES units) with this ability have the following abilities:\nEncircling Jaws: If the assault doctrine is active for your unit, your unit has +1 to advance rolls and charge rolls.\nHunter's Eye: If the devastator doctrine is active for your unit, your unit's ranged attacks can re-roll hit rolls of 1.\nFerocious Strike: If the tactical doctrine is active for your unit, your unit's attacks that target an enemy unit with 9\" have [Sustained Hits 1].\nFriendly Logan Grimnar units have the following ability:\nHowling Onslaught: (Once per battle, per army) In your command phase, you can use this ability. If you do, friendly Adeptus Astartes Monster/Vehicle units benefit from the Master of Wolves rule until the start of your next command phase.\nRestrictions: Your army can include Space Wolves units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.",
                 "name": "Master of Wolves",
                 "id": "d02f-b1eb-9dcc-fd33",
                 "hidden": false
@@ -147410,6 +148668,14 @@
                         "field": "selections",
                         "scope": "primary-catalogue",
                         "childId": "4ef9-15ce-e3e6-36de",
+                        "shared": true
+                      },
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "primary-catalogue",
+                        "childId": "f89b-84e0-6e3b-f1e2",
                         "shared": true
                       }
                     ]
@@ -148305,7 +149571,7 @@
                     "name": "Armoured Wrath",
                     "id": "5a4c-da7d-07fa-ba53",
                     "hidden": false,
-                    "description": "Each time a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to shoot or selected to fight apply one of the following when resolving those attacks:\n\n- If that unit is within 6\" of a friendly Cannok Var/Iron Father Feirros unit you can:\n\n- Re-roll one hit roll.\n\n- Re-roll one wound roll.\n\n- Re-roll one damage roll.\n\n- Otherwise you can:\n\n- Re-roll one **hit roll**.\n\n- Or: Re-roll one **wound roll**.\n\n- Or: Re-roll one **damage roll**.\n\n**Restrictions:** Your army can include Iron Hands units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter."
+                    "description": "Each time a friendly ADEPTUS ASTARTES unit is selected to shoot or selected to fight apply one of the following when resolving those attacks:\n■ If that unit is within 6\" of a friendly Caanok Var/Iron Father Feirros unit you can:\n  ■ Re-roll one hit roll.\n  ■ Re-roll one wound roll.\n  ■ Re-roll one damage roll.\n■ Otherwise you can:\n  ■ Re-roll one hit roll.\n  ■ Or: Re-roll one wound roll.\n  ■ Or: Re-roll one damage roll.\nRestrictions: Your army can include Iron Hands units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter."
                   }
                 ],
                 "constraints": [
@@ -148816,7 +150082,7 @@
                 ],
                 "rules": [
                   {
-                    "description": "Friendly Adeptus Astartes Character units have the following ability:\n**Countercharge:** (Once per battle round, per unit) When you target this unit with the Heroic Intervention **stratagem**, that use is -1CP.",
+                    "description": "Friendly Adeptus Astartes Character units have the following ability:\nCountercharge: (Once per battle round, per unit) When you target this unit with the Heroic Intervention stratagem, that use is -1CP.\nRestrictions: Your army can include Space Wolves units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.",
                     "name": "The Great Wolf Watches",
                     "id": "011b-34dd-92e7-a4db",
                     "hidden": false
@@ -166425,7 +167691,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "ADEPTUS ASTARTES model only. In your Command phase, select one ADEPTUS ASTARTES VEHICLE within 6\" of the bearer. Until the start of your next Command phase, that VEHICLE is eligible to shoot even if it Fell Back or Advanced this turn.",
+                        "$text": "ADEPTUS ASTARTES model only. In your Movement phase, you can select one visible friendly ADEPTUS ASTARTES VEHICLE unit within 6\" of this model and then select the devastator doctrine or tactical doctrine. That doctrine is active for that VEHICLE unit until the start of your next Command phase.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -199742,7 +201008,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "Ravenwing Fly/Ravenwing Mounted unit only. In your first Movement phase, this unit can make an ingress move.",
+                        "$text": "Ravenwing Fly/Mounted unit only. In your first Movement phase, this unit can make an ingress move.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
