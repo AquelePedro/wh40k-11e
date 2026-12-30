@@ -21707,6 +21707,14 @@
                 "id": "9299-627b-f875-4755"
               }
             ]
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "9ec9-ec32-5b39-3c51",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb"
           }
         ],
         "modifierGroups": [
@@ -22337,6 +22345,14 @@
                 "id": "1169-a93a-4ed6-4a17"
               }
             ]
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "79b1-2084-c4f3-78e2",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb"
           }
         ],
         "modifierGroups": [
@@ -23927,6 +23943,14 @@
                 "id": "2885-094f-b002-053a"
               }
             ]
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "0e5c-dd16-1f23-8881",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb"
           }
         ],
         "modifierGroups": [
@@ -30336,6 +30360,14 @@
                 "id": "7f88-19da-feb0-0bb2"
               }
             ]
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "a0b7-78b8-3b4f-0435",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb"
           }
         ],
         "modifierGroups": [

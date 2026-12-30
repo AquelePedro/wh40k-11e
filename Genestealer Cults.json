@@ -19559,7 +19559,7 @@
         "constraints": [
           {
             "type": "max",
-            "value": 3,
+            "value": 1,
             "field": "selections",
             "scope": "roster",
             "shared": true,
@@ -20279,22 +20279,6 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
-          },
-          {
-            "type": "set",
-            "value": 2,
-            "field": "ce3c-3b3b-f90d-e13",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ]
           }
         ]
       },

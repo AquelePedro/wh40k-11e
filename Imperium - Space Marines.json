@@ -156943,23 +156943,7 @@
                     "id": "db41-ca30-9516-75a3"
                   }
                 ],
-                "modifiers": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "notInstanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "shared": true
-                      }
-                    ],
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden"
-                  }
-                ],
+                "modifiers": [],
                 "type": "upgrade",
                 "import": true,
                 "name": "Blazing Icon",
@@ -159009,20 +158993,25 @@
                 ],
                 "modifiers": [
                   {
-                    "conditions": [
-                      {
-                        "type": "notInstanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "childId": "a0d9-c115-2a-8330",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
                     "type": "set",
                     "value": true,
-                    "field": "hidden"
+                    "field": "hidden",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "cf47-a0d7-7207-29dc",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "profiles": [
@@ -168212,7 +168201,7 @@
                             "value": 1,
                             "field": "selections",
                             "scope": "ancestor",
-                            "childId": "6c22-f7e3-6731-b974",
+                            "childId": "5179-8ede-45e3-49a2",
                             "shared": true
                           }
                         ]
@@ -168276,7 +168265,7 @@
                             "value": 1,
                             "field": "selections",
                             "scope": "ancestor",
-                            "childId": "6c22-f7e3-6731-b974",
+                            "childId": "5179-8ede-45e3-49a2",
                             "shared": true
                           }
                         ]
@@ -168930,7 +168919,7 @@
                             "value": 1,
                             "field": "selections",
                             "scope": "ancestor",
-                            "childId": "1864-62f4-2094-8a39",
+                            "childId": "81f0-f40e-c36c-5a30",
                             "shared": true
                           }
                         ]
@@ -168994,7 +168983,7 @@
                             "value": 1,
                             "field": "selections",
                             "scope": "ancestor",
-                            "childId": "1864-62f4-2094-8a39",
+                            "childId": "81f0-f40e-c36c-5a30",
                             "shared": true
                           }
                         ]
@@ -169625,7 +169614,7 @@
                             "value": 1,
                             "field": "selections",
                             "scope": "ancestor",
-                            "childId": "6c22-f7e3-6731-b974",
+                            "childId": "5179-8ede-45e3-49a2",
                             "shared": true
                           }
                         ]
@@ -169689,7 +169678,7 @@
                             "value": 1,
                             "field": "selections",
                             "scope": "ancestor",
-                            "childId": "6c22-f7e3-6731-b974",
+                            "childId": "5179-8ede-45e3-49a2",
                             "shared": true
                           }
                         ]
@@ -201596,7 +201585,7 @@
                             "value": 1,
                             "field": "selections",
                             "scope": "ancestor",
-                            "childId": "1864-62f4-2094-8a39",
+                            "childId": "81f0-f40e-c36c-5a30",
                             "shared": true
                           }
                         ]

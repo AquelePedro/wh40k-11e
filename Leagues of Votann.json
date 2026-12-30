@@ -30404,21 +30404,6 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
-              },
-              {
-                "conditions": [
-                  {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "ancestor",
-                    "childId": "8f33-5601-3707-78f4",
-                    "shared": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
               }
             ],
             "comment": "Hearthfyre Arsenal",
@@ -30537,19 +30522,32 @@
                 "field": "hidden"
               },
               {
-                "conditions": [
-                  {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "ancestor",
-                    "childId": "851c-510c-5ca3-a40a",
-                    "shared": true
-                  }
-                ],
                 "type": "set",
                 "value": true,
-                "field": "hidden"
+                "field": "hidden",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "851c-510c-5ca3-a40a",
+                        "shared": true
+                      },
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2f7e-4566-c55b-9a8c",
+                        "shared": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "comment": "Hearthfyre Arsenal",

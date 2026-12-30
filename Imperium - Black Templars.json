@@ -5453,7 +5453,7 @@
         "constraints": [
           {
             "type": "max",
-            "value": 3,
+            "value": 1,
             "field": "selections",
             "scope": "roster",
             "shared": true,
@@ -6170,22 +6170,6 @@
             "type": "add",
             "value": "Cannot have a standard Emperor's Champion AND an Anointed Emperor's Champion",
             "field": "error"
-          },
-          {
-            "type": "set",
-            "value": 2,
-            "field": "4203-5e64-70bd-9412",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ]
           }
         ],
         "type": "model",
